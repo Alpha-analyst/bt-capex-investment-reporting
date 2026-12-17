@@ -1,0 +1,144 @@
+period,basis,unit,metric,value,uom,source_id,page,note
+FY25,old,Consumer,adj_revenue,9695,gbp_m,FY26R,3,
+FY25,old,Business,adj_revenue,5348,gbp_m,FY26R,3,
+FY25,old,International,adj_revenue,2499,gbp_m,FY26R,3,
+FY25,old,Openreach,adj_revenue,6156,gbp_m,FY26R,3,
+FY25,old,Other,adj_revenue,12,gbp_m,FY26R,3,
+FY25,old,Eliminations,adj_revenue,-3340,gbp_m,FY26R,3,Intra-group trading (Openreach sells to Consumer and Business)
+FY25,old,Group,adj_revenue,20370,gbp_m,FY26R,3,
+FY26,old,Consumer,adj_revenue,9494,gbp_m,FY26R,3,
+FY26,old,Business,adj_revenue,5257,gbp_m,FY26R,3,
+FY26,old,International,adj_revenue,2114,gbp_m,FY26R,3,
+FY26,old,Openreach,adj_revenue,6190,gbp_m,FY26R,3,
+FY26,old,Other,adj_revenue,13,gbp_m,FY26R,3,
+FY26,old,Eliminations,adj_revenue,-3422,gbp_m,FY26R,3,Intra-group trading
+FY26,old,Group,adj_revenue,19646,gbp_m,FY26R,3,
+FY25,old,Consumer,adj_ebitda,2644,gbp_m,FY26R,3,
+FY25,old,Business,adj_ebitda,1331,gbp_m,FY26R,3,
+FY25,old,International,adj_ebitda,205,gbp_m,FY26R,3,
+FY25,old,Openreach,adj_ebitda,4029,gbp_m,FY26R,3,
+FY25,old,Other,adj_ebitda,0,gbp_m,FY26R,3,Shown as a dash in the release
+FY25,old,Group,adj_ebitda,8209,gbp_m,FY26R,3,
+FY26,old,Consumer,adj_ebitda,2602,gbp_m,FY26R,3,
+FY26,old,Business,adj_ebitda,1266,gbp_m,FY26R,3,
+FY26,old,International,adj_ebitda,145,gbp_m,FY26R,3,
+FY26,old,Openreach,adj_ebitda,4225,gbp_m,FY26R,3,
+FY26,old,Other,adj_ebitda,-8,gbp_m,FY26R,3,
+FY26,old,Group,adj_ebitda,8230,gbp_m,FY26R,3,
+FY25,old,Consumer,capex,1207,gbp_m,FY26R,7,
+FY25,old,Business,capex,582,gbp_m,FY26R,8,
+FY25,old,International,capex,140,gbp_m,FY26R,9,
+FY25,old,Openreach,capex,2838,gbp_m,FY26R,10,
+FY25,old,Group,capex,4857,gbp_m,FY26R,2,Capex excluding spectrum (no spectrum in FY25)
+FY26,old,Consumer,capex,1155,gbp_m,FY26R,7,
+FY26,old,Business,capex,616,gbp_m,FY26R,8,
+FY26,old,International,capex,109,gbp_m,FY26R,9,
+FY26,old,Openreach,capex,3171,gbp_m,FY26R,10,
+FY26,old,Group,capex,5114,gbp_m,FY26R,2,Capex excluding spectrum; reported capex incl. spectrum 5127
+FY25,old,Consumer,normalised_fcf,1025,gbp_m,FY26R,3,
+FY25,old,Business,normalised_fcf,540,gbp_m,FY26R,3,
+FY25,old,International,normalised_fcf,-34,gbp_m,FY26R,3,
+FY25,old,Openreach,normalised_fcf,839,gbp_m,FY26R,3,
+FY25,old,Other,normalised_fcf,-772,gbp_m,FY26R,3,
+FY25,old,Group,normalised_fcf,1598,gbp_m,FY26R,2,
+FY26,old,Consumer,normalised_fcf,1273,gbp_m,FY26R,3,
+FY26,old,Business,normalised_fcf,530,gbp_m,FY26R,3,
+FY26,old,International,normalised_fcf,-117,gbp_m,FY26R,3,
+FY26,old,Openreach,normalised_fcf,792,gbp_m,FY26R,3,
+FY26,old,Other,normalised_fcf,-970,gbp_m,FY26R,3,
+FY26,old,Group,normalised_fcf,1508,gbp_m,FY26R,2,
+H1FY26,continuing,Consumer,adj_revenue,4684,gbp_m,H1R,2,Re-presented
+H1FY26,continuing,Business,adj_revenue,2589,gbp_m,H1R,2,Re-presented
+H1FY26,continuing,Openreach,adj_revenue,3131,gbp_m,H1R,2,Re-presented
+H1FY26,continuing,Other,adj_revenue,6,gbp_m,H1R,2,Re-presented
+H1FY26,continuing,Eliminations,adj_revenue,-1714,gbp_m,H1R,2,Re-presented
+H1FY26,continuing,Group,adj_revenue,8696,gbp_m,H1R,2,Re-presented
+H1FY27,continuing,Consumer,adj_revenue,4783,gbp_m,H1R,2,
+H1FY27,continuing,Business,adj_revenue,2574,gbp_m,H1R,2,
+H1FY27,continuing,Openreach,adj_revenue,3160,gbp_m,H1R,2,
+H1FY27,continuing,Other,adj_revenue,6,gbp_m,H1R,2,
+H1FY27,continuing,Eliminations,adj_revenue,-1773,gbp_m,H1R,2,
+H1FY27,continuing,Group,adj_revenue,8750,gbp_m,H1R,2,
+H1FY26,continuing,Consumer,adj_ebitda,1274,gbp_m,H1R,2,Re-presented
+H1FY26,continuing,Business,adj_ebitda,647,gbp_m,H1R,2,Re-presented
+H1FY26,continuing,Openreach,adj_ebitda,2148,gbp_m,H1R,2,Re-presented
+H1FY26,continuing,Other,adj_ebitda,-9,gbp_m,H1R,2,Re-presented
+H1FY26,continuing,Group,adj_ebitda,4060,gbp_m,H1R,2,Re-presented
+H1FY27,continuing,Consumer,adj_ebitda,1255,gbp_m,H1R,2,
+H1FY27,continuing,Business,adj_ebitda,601,gbp_m,H1R,2,
+H1FY27,continuing,Openreach,adj_ebitda,2238,gbp_m,H1R,2,
+H1FY27,continuing,Other,adj_ebitda,3,gbp_m,H1R,2,
+H1FY27,continuing,Group,adj_ebitda,4097,gbp_m,H1R,2,
+H1FY26,continuing,Consumer,capex,567,gbp_m,H1R,7,Re-presented
+H1FY26,continuing,Business,capex,268,gbp_m,H1R,8,Re-presented
+H1FY26,continuing,Openreach,capex,1529,gbp_m,H1R,9,Re-presented
+H1FY26,continuing,Group,capex,2390,gbp_m,H1R,2,Re-presented
+H1FY27,continuing,Consumer,capex,509,gbp_m,H1R,7,
+H1FY27,continuing,Business,capex,318,gbp_m,H1R,8,
+H1FY27,continuing,Openreach,capex,1419,gbp_m,H1R,9,
+H1FY27,continuing,Group,capex,2282,gbp_m,H1R,2,
+H1FY26,continuing,Consumer,normalised_fcf,540,gbp_m,H1R,2,Re-presented
+H1FY26,continuing,Business,normalised_fcf,164,gbp_m,H1R,2,Re-presented
+H1FY26,continuing,Openreach,normalised_fcf,296,gbp_m,H1R,2,Re-presented
+H1FY26,continuing,Other,normalised_fcf,-431,gbp_m,H1R,2,Re-presented
+H1FY26,continuing,Group,normalised_fcf,569,gbp_m,H1R,2,Re-presented
+H1FY27,continuing,Consumer,normalised_fcf,394,gbp_m,H1R,2,
+H1FY27,continuing,Business,normalised_fcf,-25,gbp_m,H1R,2,
+H1FY27,continuing,Openreach,normalised_fcf,247,gbp_m,H1R,2,
+H1FY27,continuing,Other,normalised_fcf,-380,gbp_m,H1R,2,
+H1FY27,continuing,Group,normalised_fcf,236,gbp_m,H1R,2,
+H1FY26,discontinued,International,adj_revenue,1110,gbp_m,H1R,3,Includes 150 from five businesses divested in FY26
+H1FY27,discontinued,International,adj_revenue,923,gbp_m,H1R,3,
+H1FY26,discontinued,International,adj_ebitda,66,gbp_m,H1R,3,Includes 30 from divested businesses
+H1FY27,discontinued,International,adj_ebitda,60,gbp_m,H1R,3,
+FY25,old,Group,reported_revenue,20358,gbp_m,FY26R,2,
+FY26,old,Group,reported_revenue,19654,gbp_m,FY26R,2,
+FY25,old,Group,reported_pbt,1334,gbp_m,FY26R,2,
+FY26,old,Group,reported_pbt,1436,gbp_m,FY26R,2,
+FY26,old,Group,capex_incl_spectrum,5127,gbp_m,FY26R,2,
+FY25,old,Group,net_debt,19816,gbp_m,FY26R,2,
+FY26,old,Group,net_debt,19966,gbp_m,FY26R,2,
+FY25,old,Group,cash_capex,4937,gbp_m,FY26R,16,
+FY26,old,Group,cash_capex,5169,gbp_m,FY26R,16,
+FY25,old,Group,interest_paid,956,gbp_m,FY26R,16,
+FY26,old,Group,interest_paid,1028,gbp_m,FY26R,16,
+FY25,old,Group,lease_payments,739,gbp_m,FY26R,16,
+FY26,old,Group,lease_payments,731,gbp_m,FY26R,16,
+FY25,old,Group,tax_paid,-35,gbp_m,FY26R,16,Net refund of 35 in FY25
+FY26,old,Group,tax_paid,58,gbp_m,FY26R,16,
+FY25,old,Group,pension_deficit_payments,803,gbp_m,FY26R,16,Below normalised FCF (glossary p.11)
+FY26,old,Group,pension_deficit_payments,790,gbp_m,FY26R,16,Below normalised FCF (glossary p.11)
+FY25,old,Group,specific_items_cash,498,gbp_m,FY26R,6,
+FY26,old,Group,specific_items_cash,415,gbp_m,FY26R,6,
+H1FY26,continuing,Group,reported_revenue,8700,gbp_m,H1R,2,
+H1FY27,continuing,Group,reported_revenue,8753,gbp_m,H1R,2,
+H1FY26,continuing,Group,reported_pbt,956,gbp_m,H1R,2,
+H1FY27,continuing,Group,reported_pbt,1071,gbp_m,H1R,2,
+H1FY27,continuing,Group,net_debt,21006,gbp_m,H1R,2,At 30 September 2026
+H1FY26,continuing,Group,cash_from_operations,2868,gbp_m,H1R,14,
+H1FY27,continuing,Group,cash_from_operations,2567,gbp_m,H1R,14,
+H1FY26,continuing,Group,cash_capex,2533,gbp_m,H1R,14,
+H1FY27,continuing,Group,cash_capex,2518,gbp_m,H1R,14,
+H1FY26,continuing,Group,interest_paid,437,gbp_m,H1R,14,
+H1FY27,continuing,Group,interest_paid,385,gbp_m,H1R,14,
+H1FY26,continuing,Group,lease_payments,335,gbp_m,H1R,14,
+H1FY27,continuing,Group,lease_payments,352,gbp_m,H1R,14,
+H1FY26,continuing,Group,tax_paid,15,gbp_m,H1R,14,
+H1FY27,continuing,Group,tax_paid,13,gbp_m,H1R,14,
+H1FY26,continuing,Group,pension_deficit_payments,789,gbp_m,H1R,14,
+H1FY27,continuing,Group,pension_deficit_payments,780,gbp_m,H1R,14,
+H1FY26,continuing,Group,specific_items_cash,210,gbp_m,H1R,6,
+H1FY27,continuing,Group,specific_items_cash,157,gbp_m,H1R,6,
+FY26,old,Openreach,fttp_premises_passed,23.0,m,FY26R,1,p.10 says over 22.9m
+H1FY27,continuing,Openreach,fttp_premises_passed,24.1,m,H1R,9,
+FY26,old,Openreach,fttp_built_in_period,4.8,m,FY26R,1,Record
+H1FY27,continuing,Openreach,fttp_built_in_period,1.2,m,H1R,9,
+FY26,old,Openreach,fttp_connections,8.8,m,FY26R,10,
+H1FY27,continuing,Openreach,fttp_connections,9.9,m,H1R,9,Passed 10m in October 2026
+FY26,old,Openreach,fttp_net_adds,2.2,m,FY26R,10,
+H1FY27,continuing,Openreach,fttp_net_adds,1.1,m,H1R,9,
+FY26,old,Openreach,fttp_takeup_reported,38,pct,FY26R,10,Reported as over 38%
+H1FY27,continuing,Openreach,fttp_takeup_reported,41,pct,H1R,9,
+FY26,old,Openreach,broadband_line_losses,825,k,FY26R,10,
+H1FY27,continuing,Openreach,broadband_line_losses,366,k,H1R,9,
+FY26,old,Consumer,broadband_arpu,41.7,gbp_month,FY26R,1,Down 1%

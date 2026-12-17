@@ -1,0 +1,144 @@
+period,basis,unit,metric,value,uom,source_id,page,note,document,published
+H1FY26,continuing,Business,adj_ebitda,647.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Consumer,adj_ebitda,1274.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Group,adj_ebitda,4060.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Openreach,adj_ebitda,2148.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Other,adj_ebitda,-9.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Business,adj_ebitda,601.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Consumer,adj_ebitda,1255.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Group,adj_ebitda,4097.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Openreach,adj_ebitda,2238.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Other,adj_ebitda,3.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,discontinued,International,adj_ebitda,66.0,gbp_m,H1R,3,Includes 30 from divested businesses,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,discontinued,International,adj_ebitda,60.0,gbp_m,H1R,3,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY25,old,Business,adj_ebitda,1331.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Consumer,adj_ebitda,2644.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Group,adj_ebitda,8209.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,International,adj_ebitda,205.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Openreach,adj_ebitda,4029.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Other,adj_ebitda,0.0,gbp_m,FY26R,3,Shown as a dash in the release,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Business,adj_ebitda,1266.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Consumer,adj_ebitda,2602.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Group,adj_ebitda,8230.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,International,adj_ebitda,145.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Openreach,adj_ebitda,4225.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Other,adj_ebitda,-8.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY26,continuing,Business,adj_revenue,2589.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Consumer,adj_revenue,4684.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Eliminations,adj_revenue,-1714.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Group,adj_revenue,8696.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Openreach,adj_revenue,3131.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Other,adj_revenue,6.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Business,adj_revenue,2574.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Consumer,adj_revenue,4783.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Eliminations,adj_revenue,-1773.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Group,adj_revenue,8750.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Openreach,adj_revenue,3160.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Other,adj_revenue,6.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,discontinued,International,adj_revenue,1110.0,gbp_m,H1R,3,Includes 150 from five businesses divested in FY26,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,discontinued,International,adj_revenue,923.0,gbp_m,H1R,3,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY25,old,Business,adj_revenue,5348.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Consumer,adj_revenue,9695.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Eliminations,adj_revenue,-3340.0,gbp_m,FY26R,3,Intra-group trading (Openreach sells to Consumer and Business),Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Group,adj_revenue,20370.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,International,adj_revenue,2499.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Openreach,adj_revenue,6156.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Other,adj_revenue,12.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Business,adj_revenue,5257.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Consumer,adj_revenue,9494.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Eliminations,adj_revenue,-3422.0,gbp_m,FY26R,3,Intra-group trading,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Group,adj_revenue,19646.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,International,adj_revenue,2114.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Openreach,adj_revenue,6190.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Other,adj_revenue,13.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Consumer,broadband_arpu,41.7,gbp_month,FY26R,1,Down 1%,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY27,continuing,Openreach,broadband_line_losses,366.0,k,H1R,9,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY26,old,Openreach,broadband_line_losses,825.0,k,FY26R,10,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY26,continuing,Business,capex,268.0,gbp_m,H1R,8,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Consumer,capex,567.0,gbp_m,H1R,7,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Group,capex,2390.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Openreach,capex,1529.0,gbp_m,H1R,9,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Business,capex,318.0,gbp_m,H1R,8,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Consumer,capex,509.0,gbp_m,H1R,7,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Group,capex,2282.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Openreach,capex,1419.0,gbp_m,H1R,9,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY25,old,Business,capex,582.0,gbp_m,FY26R,8,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Consumer,capex,1207.0,gbp_m,FY26R,7,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Group,capex,4857.0,gbp_m,FY26R,2,Capex excluding spectrum (no spectrum in FY25),Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,International,capex,140.0,gbp_m,FY26R,9,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Openreach,capex,2838.0,gbp_m,FY26R,10,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Business,capex,616.0,gbp_m,FY26R,8,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Consumer,capex,1155.0,gbp_m,FY26R,7,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Group,capex,5114.0,gbp_m,FY26R,2,Capex excluding spectrum; reported capex incl. spectrum 5127,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,International,capex,109.0,gbp_m,FY26R,9,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Openreach,capex,3171.0,gbp_m,FY26R,10,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Group,capex_incl_spectrum,5127.0,gbp_m,FY26R,2,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY26,continuing,Group,cash_capex,2533.0,gbp_m,H1R,14,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Group,cash_capex,2518.0,gbp_m,H1R,14,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY25,old,Group,cash_capex,4937.0,gbp_m,FY26R,16,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Group,cash_capex,5169.0,gbp_m,FY26R,16,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY26,continuing,Group,cash_from_operations,2868.0,gbp_m,H1R,14,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Group,cash_from_operations,2567.0,gbp_m,H1R,14,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Openreach,fttp_built_in_period,1.2,m,H1R,9,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY26,old,Openreach,fttp_built_in_period,4.8,m,FY26R,1,Record,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY27,continuing,Openreach,fttp_connections,9.9,m,H1R,9,Passed 10m in October 2026,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY26,old,Openreach,fttp_connections,8.8,m,FY26R,10,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY27,continuing,Openreach,fttp_net_adds,1.1,m,H1R,9,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY26,old,Openreach,fttp_net_adds,2.2,m,FY26R,10,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY27,continuing,Openreach,fttp_premises_passed,24.1,m,H1R,9,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY26,old,Openreach,fttp_premises_passed,23.0,m,FY26R,1,p.10 says over 22.9m,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY27,continuing,Openreach,fttp_takeup_reported,41.0,pct,H1R,9,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY26,old,Openreach,fttp_takeup_reported,38.0,pct,FY26R,10,Reported as over 38%,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY26,continuing,Group,interest_paid,437.0,gbp_m,H1R,14,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Group,interest_paid,385.0,gbp_m,H1R,14,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY25,old,Group,interest_paid,956.0,gbp_m,FY26R,16,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Group,interest_paid,1028.0,gbp_m,FY26R,16,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY26,continuing,Group,lease_payments,335.0,gbp_m,H1R,14,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Group,lease_payments,352.0,gbp_m,H1R,14,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY25,old,Group,lease_payments,739.0,gbp_m,FY26R,16,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Group,lease_payments,731.0,gbp_m,FY26R,16,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY27,continuing,Group,net_debt,21006.0,gbp_m,H1R,2,At 30 September 2026,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY25,old,Group,net_debt,19816.0,gbp_m,FY26R,2,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Group,net_debt,19966.0,gbp_m,FY26R,2,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY26,continuing,Business,normalised_fcf,164.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Consumer,normalised_fcf,540.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Group,normalised_fcf,569.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Openreach,normalised_fcf,296.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY26,continuing,Other,normalised_fcf,-431.0,gbp_m,H1R,2,Re-presented,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Business,normalised_fcf,-25.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Consumer,normalised_fcf,394.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Group,normalised_fcf,236.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Openreach,normalised_fcf,247.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Other,normalised_fcf,-380.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY25,old,Business,normalised_fcf,540.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Consumer,normalised_fcf,1025.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Group,normalised_fcf,1598.0,gbp_m,FY26R,2,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,International,normalised_fcf,-34.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Openreach,normalised_fcf,839.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY25,old,Other,normalised_fcf,-772.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Business,normalised_fcf,530.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Consumer,normalised_fcf,1273.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Group,normalised_fcf,1508.0,gbp_m,FY26R,2,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,International,normalised_fcf,-117.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Openreach,normalised_fcf,792.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Other,normalised_fcf,-970.0,gbp_m,FY26R,3,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY26,continuing,Group,pension_deficit_payments,789.0,gbp_m,H1R,14,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Group,pension_deficit_payments,780.0,gbp_m,H1R,14,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY25,old,Group,pension_deficit_payments,803.0,gbp_m,FY26R,16,Below normalised FCF (glossary p.11),Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Group,pension_deficit_payments,790.0,gbp_m,FY26R,16,Below normalised FCF (glossary p.11),Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY26,continuing,Group,reported_pbt,956.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Group,reported_pbt,1071.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY25,old,Group,reported_pbt,1334.0,gbp_m,FY26R,2,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Group,reported_pbt,1436.0,gbp_m,FY26R,2,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY26,continuing,Group,reported_revenue,8700.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Group,reported_revenue,8753.0,gbp_m,H1R,2,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY25,old,Group,reported_revenue,20358.0,gbp_m,FY26R,2,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Group,reported_revenue,19654.0,gbp_m,FY26R,2,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY26,continuing,Group,specific_items_cash,210.0,gbp_m,H1R,6,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Group,specific_items_cash,157.0,gbp_m,H1R,6,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY25,old,Group,specific_items_cash,498.0,gbp_m,FY26R,6,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Group,specific_items_cash,415.0,gbp_m,FY26R,6,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+H1FY26,continuing,Group,tax_paid,15.0,gbp_m,H1R,14,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+H1FY27,continuing,Group,tax_paid,13.0,gbp_m,H1R,14,,Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf),2026-11-05
+FY25,old,Group,tax_paid,-35.0,gbp_m,FY26R,16,Net refund of 35 in FY25,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21
+FY26,old,Group,tax_paid,58.0,gbp_m,FY26R,16,,Results for the full year to 31 March 2026 (fy26-release.pdf),2026-05-21

@@ -1,0 +1,9 @@
+metric,value,uom,source_id,page,note
+uk_full_fibre_coverage_pct,84,pct,OFCOM,summary,All networks; 25.8m homes
+uk_full_fibre_homes_m,25.8,m,OFCOM,summary,
+uk_gigabit_coverage_pct,90,pct,OFCOM,summary,
+uk_full_fibre_takeup_pct,51,pct,OFCOM,summary,Households with access that have taken it up
+vmo2_ytd_revenue,7215.7,gbp_m,VMO2,5,9 months to Sep 2026
+vmo2_ytd_capex,1589.8,gbp_m,VMO2,10,9 months to Sep 2026
+openreach_build_cost_low_2021,250,gbp_per_premise,REG21,web,Average build cost per premise passed (Nov 2021)
+openreach_build_cost_high_2021,300,gbp_per_premise,REG21,web,

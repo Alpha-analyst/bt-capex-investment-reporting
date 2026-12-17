@@ -1,0 +1,4620 @@
+{
+ "generated": "2026-12-17",
+ "kpis": {
+  "revenue": 8750.0,
+  "revenue_chg": 0.006209751609935602,
+  "ebitda": 4097.0,
+  "ebitda_chg": 0.009113300492610837,
+  "capex": 2282.0,
+  "capex_chg": -0.045188284518828455,
+  "nfcf": 236.0,
+  "nfcf_chg": -0.5852372583479789
+ },
+ "units": {
+  "FY25": {
+   "adj_revenue": [
+    {
+     "line": "Consumer",
+     "value": 9695.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 5348.0,
+     "kind": "reported"
+    },
+    {
+     "line": "International",
+     "value": 2499.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 6156.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other",
+     "value": 12.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Eliminations",
+     "value": -3340.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Group",
+     "value": 20370.0,
+     "kind": "reported"
+    }
+   ],
+   "adj_ebitda": [
+    {
+     "line": "Consumer",
+     "value": 2644.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 1331.0,
+     "kind": "reported"
+    },
+    {
+     "line": "International",
+     "value": 205.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 4029.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other",
+     "value": 0.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Group",
+     "value": 8209.0,
+     "kind": "reported"
+    }
+   ],
+   "capex": [
+    {
+     "line": "Consumer",
+     "value": 1207.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 582.0,
+     "kind": "reported"
+    },
+    {
+     "line": "International",
+     "value": 140.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 2838.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other / not disclosed (derived)",
+     "value": 90.0,
+     "kind": "derived"
+    },
+    {
+     "line": "Group",
+     "value": 4857.0,
+     "kind": "reported"
+    }
+   ],
+   "normalised_fcf": [
+    {
+     "line": "Consumer",
+     "value": 1025.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 540.0,
+     "kind": "reported"
+    },
+    {
+     "line": "International",
+     "value": -34.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 839.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other",
+     "value": -772.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Group",
+     "value": 1598.0,
+     "kind": "reported"
+    }
+   ]
+  },
+  "FY26": {
+   "adj_revenue": [
+    {
+     "line": "Consumer",
+     "value": 9494.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 5257.0,
+     "kind": "reported"
+    },
+    {
+     "line": "International",
+     "value": 2114.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 6190.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other",
+     "value": 13.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Eliminations",
+     "value": -3422.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Group",
+     "value": 19646.0,
+     "kind": "reported"
+    }
+   ],
+   "adj_ebitda": [
+    {
+     "line": "Consumer",
+     "value": 2602.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 1266.0,
+     "kind": "reported"
+    },
+    {
+     "line": "International",
+     "value": 145.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 4225.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other",
+     "value": -8.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Group",
+     "value": 8230.0,
+     "kind": "reported"
+    }
+   ],
+   "capex": [
+    {
+     "line": "Consumer",
+     "value": 1155.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 616.0,
+     "kind": "reported"
+    },
+    {
+     "line": "International",
+     "value": 109.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 3171.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other / not disclosed (derived)",
+     "value": 63.0,
+     "kind": "derived"
+    },
+    {
+     "line": "Group",
+     "value": 5114.0,
+     "kind": "reported"
+    }
+   ],
+   "normalised_fcf": [
+    {
+     "line": "Consumer",
+     "value": 1273.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 530.0,
+     "kind": "reported"
+    },
+    {
+     "line": "International",
+     "value": -117.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 792.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other",
+     "value": -970.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Group",
+     "value": 1508.0,
+     "kind": "reported"
+    }
+   ]
+  },
+  "H1FY26": {
+   "adj_revenue": [
+    {
+     "line": "Consumer",
+     "value": 4684.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 2589.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 3131.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other",
+     "value": 6.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Eliminations",
+     "value": -1714.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Group",
+     "value": 8696.0,
+     "kind": "reported"
+    }
+   ],
+   "adj_ebitda": [
+    {
+     "line": "Consumer",
+     "value": 1274.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 647.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 2148.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other",
+     "value": -9.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Group",
+     "value": 4060.0,
+     "kind": "reported"
+    }
+   ],
+   "capex": [
+    {
+     "line": "Consumer",
+     "value": 567.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 268.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 1529.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other / not disclosed (derived)",
+     "value": 26.0,
+     "kind": "derived"
+    },
+    {
+     "line": "Group",
+     "value": 2390.0,
+     "kind": "reported"
+    }
+   ],
+   "normalised_fcf": [
+    {
+     "line": "Consumer",
+     "value": 540.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 164.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 296.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other",
+     "value": -431.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Group",
+     "value": 569.0,
+     "kind": "reported"
+    }
+   ]
+  },
+  "H1FY27": {
+   "adj_revenue": [
+    {
+     "line": "Consumer",
+     "value": 4783.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 2574.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 3160.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other",
+     "value": 6.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Eliminations",
+     "value": -1773.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Group",
+     "value": 8750.0,
+     "kind": "reported"
+    }
+   ],
+   "adj_ebitda": [
+    {
+     "line": "Consumer",
+     "value": 1255.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 601.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 2238.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other",
+     "value": 3.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Group",
+     "value": 4097.0,
+     "kind": "reported"
+    }
+   ],
+   "capex": [
+    {
+     "line": "Consumer",
+     "value": 509.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": 318.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 1419.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other / not disclosed (derived)",
+     "value": 36.0,
+     "kind": "derived"
+    },
+    {
+     "line": "Group",
+     "value": 2282.0,
+     "kind": "reported"
+    }
+   ],
+   "normalised_fcf": [
+    {
+     "line": "Consumer",
+     "value": 394.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Business",
+     "value": -25.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Openreach",
+     "value": 247.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Other",
+     "value": -380.0,
+     "kind": "reported"
+    },
+    {
+     "line": "Group",
+     "value": 236.0,
+     "kind": "reported"
+    }
+   ]
+  }
+ },
+ "variance_h1": [
+  {
+   "metric": "adj_revenue",
+   "metric_label": "Adjusted revenue",
+   "line": "Consumer",
+   "prior": 4684.0,
+   "current": 4783.0,
+   "change": 99.0,
+   "change_pct": 0.021135781383432962,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_revenue",
+   "metric_label": "Adjusted revenue",
+   "line": "Business",
+   "prior": 2589.0,
+   "current": 2574.0,
+   "change": -15.0,
+   "change_pct": -0.005793742757821553,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_revenue",
+   "metric_label": "Adjusted revenue",
+   "line": "Openreach",
+   "prior": 3131.0,
+   "current": 3160.0,
+   "change": 29.0,
+   "change_pct": 0.009262216544235069,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_revenue",
+   "metric_label": "Adjusted revenue",
+   "line": "Other",
+   "prior": 6.0,
+   "current": 6.0,
+   "change": 0.0,
+   "change_pct": 0.0,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_revenue",
+   "metric_label": "Adjusted revenue",
+   "line": "Eliminations",
+   "prior": -1714.0,
+   "current": -1773.0,
+   "change": -59.0,
+   "change_pct": -0.03442240373395566,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_revenue",
+   "metric_label": "Adjusted revenue",
+   "line": "Group",
+   "prior": 8696.0,
+   "current": 8750.0,
+   "change": 54.0,
+   "change_pct": 0.006209751609935602,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_ebitda",
+   "metric_label": "Adjusted EBITDA",
+   "line": "Consumer",
+   "prior": 1274.0,
+   "current": 1255.0,
+   "change": -19.0,
+   "change_pct": -0.014913657770800628,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_ebitda",
+   "metric_label": "Adjusted EBITDA",
+   "line": "Business",
+   "prior": 647.0,
+   "current": 601.0,
+   "change": -46.0,
+   "change_pct": -0.07109737248840804,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_ebitda",
+   "metric_label": "Adjusted EBITDA",
+   "line": "Openreach",
+   "prior": 2148.0,
+   "current": 2238.0,
+   "change": 90.0,
+   "change_pct": 0.04189944134078212,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_ebitda",
+   "metric_label": "Adjusted EBITDA",
+   "line": "Other",
+   "prior": -9.0,
+   "current": 3.0,
+   "change": 12.0,
+   "change_pct": 1.3333333333333333,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_ebitda",
+   "metric_label": "Adjusted EBITDA",
+   "line": "Group",
+   "prior": 4060.0,
+   "current": 4097.0,
+   "change": 37.0,
+   "change_pct": 0.009113300492610837,
+   "kind": "reported"
+  },
+  {
+   "metric": "capex",
+   "metric_label": "Capex (excl. spectrum)",
+   "line": "Consumer",
+   "prior": 567.0,
+   "current": 509.0,
+   "change": -58.0,
+   "change_pct": -0.10229276895943562,
+   "kind": "reported"
+  },
+  {
+   "metric": "capex",
+   "metric_label": "Capex (excl. spectrum)",
+   "line": "Business",
+   "prior": 268.0,
+   "current": 318.0,
+   "change": 50.0,
+   "change_pct": 0.1865671641791045,
+   "kind": "reported"
+  },
+  {
+   "metric": "capex",
+   "metric_label": "Capex (excl. spectrum)",
+   "line": "Openreach",
+   "prior": 1529.0,
+   "current": 1419.0,
+   "change": -110.0,
+   "change_pct": -0.07194244604316546,
+   "kind": "reported"
+  },
+  {
+   "metric": "capex",
+   "metric_label": "Capex (excl. spectrum)",
+   "line": "Other / not disclosed (derived)",
+   "prior": 26.0,
+   "current": 36.0,
+   "change": 10.0,
+   "change_pct": 0.38461538461538464,
+   "kind": "derived"
+  },
+  {
+   "metric": "capex",
+   "metric_label": "Capex (excl. spectrum)",
+   "line": "Group",
+   "prior": 2390.0,
+   "current": 2282.0,
+   "change": -108.0,
+   "change_pct": -0.045188284518828455,
+   "kind": "reported"
+  },
+  {
+   "metric": "normalised_fcf",
+   "metric_label": "Normalised free cash flow",
+   "line": "Consumer",
+   "prior": 540.0,
+   "current": 394.0,
+   "change": -146.0,
+   "change_pct": -0.27037037037037037,
+   "kind": "reported"
+  },
+  {
+   "metric": "normalised_fcf",
+   "metric_label": "Normalised free cash flow",
+   "line": "Business",
+   "prior": 164.0,
+   "current": -25.0,
+   "change": -189.0,
+   "change_pct": -1.1524390243902438,
+   "kind": "reported"
+  },
+  {
+   "metric": "normalised_fcf",
+   "metric_label": "Normalised free cash flow",
+   "line": "Openreach",
+   "prior": 296.0,
+   "current": 247.0,
+   "change": -49.0,
+   "change_pct": -0.16554054054054054,
+   "kind": "reported"
+  },
+  {
+   "metric": "normalised_fcf",
+   "metric_label": "Normalised free cash flow",
+   "line": "Other",
+   "prior": -431.0,
+   "current": -380.0,
+   "change": 51.0,
+   "change_pct": 0.11832946635730858,
+   "kind": "reported"
+  },
+  {
+   "metric": "normalised_fcf",
+   "metric_label": "Normalised free cash flow",
+   "line": "Group",
+   "prior": 569.0,
+   "current": 236.0,
+   "change": -333.0,
+   "change_pct": -0.5852372583479789,
+   "kind": "reported"
+  }
+ ],
+ "variance_fy": [
+  {
+   "metric": "adj_revenue",
+   "metric_label": "Adjusted revenue",
+   "line": "Consumer",
+   "prior": 9695.0,
+   "current": 9494.0,
+   "change": -201.0,
+   "change_pct": -0.02073233625580196,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_revenue",
+   "metric_label": "Adjusted revenue",
+   "line": "Business",
+   "prior": 5348.0,
+   "current": 5257.0,
+   "change": -91.0,
+   "change_pct": -0.017015706806282723,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_revenue",
+   "metric_label": "Adjusted revenue",
+   "line": "International",
+   "prior": 2499.0,
+   "current": 2114.0,
+   "change": -385.0,
+   "change_pct": -0.15406162464985995,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_revenue",
+   "metric_label": "Adjusted revenue",
+   "line": "Openreach",
+   "prior": 6156.0,
+   "current": 6190.0,
+   "change": 34.0,
+   "change_pct": 0.005523066926575698,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_revenue",
+   "metric_label": "Adjusted revenue",
+   "line": "Other",
+   "prior": 12.0,
+   "current": 13.0,
+   "change": 1.0,
+   "change_pct": 0.08333333333333333,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_revenue",
+   "metric_label": "Adjusted revenue",
+   "line": "Eliminations",
+   "prior": -3340.0,
+   "current": -3422.0,
+   "change": -82.0,
+   "change_pct": -0.024550898203592814,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_revenue",
+   "metric_label": "Adjusted revenue",
+   "line": "Group",
+   "prior": 20370.0,
+   "current": 19646.0,
+   "change": -724.0,
+   "change_pct": -0.03554246440844379,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_ebitda",
+   "metric_label": "Adjusted EBITDA",
+   "line": "Consumer",
+   "prior": 2644.0,
+   "current": 2602.0,
+   "change": -42.0,
+   "change_pct": -0.01588502269288956,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_ebitda",
+   "metric_label": "Adjusted EBITDA",
+   "line": "Business",
+   "prior": 1331.0,
+   "current": 1266.0,
+   "change": -65.0,
+   "change_pct": -0.048835462058602556,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_ebitda",
+   "metric_label": "Adjusted EBITDA",
+   "line": "International",
+   "prior": 205.0,
+   "current": 145.0,
+   "change": -60.0,
+   "change_pct": -0.2926829268292683,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_ebitda",
+   "metric_label": "Adjusted EBITDA",
+   "line": "Openreach",
+   "prior": 4029.0,
+   "current": 4225.0,
+   "change": 196.0,
+   "change_pct": 0.04864730702407545,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_ebitda",
+   "metric_label": "Adjusted EBITDA",
+   "line": "Other",
+   "prior": 0.0,
+   "current": -8.0,
+   "change": -8.0,
+   "change_pct": null,
+   "kind": "reported"
+  },
+  {
+   "metric": "adj_ebitda",
+   "metric_label": "Adjusted EBITDA",
+   "line": "Group",
+   "prior": 8209.0,
+   "current": 8230.0,
+   "change": 21.0,
+   "change_pct": 0.0025581678645389206,
+   "kind": "reported"
+  },
+  {
+   "metric": "capex",
+   "metric_label": "Capex (excl. spectrum)",
+   "line": "Consumer",
+   "prior": 1207.0,
+   "current": 1155.0,
+   "change": -52.0,
+   "change_pct": -0.04308202154101077,
+   "kind": "reported"
+  },
+  {
+   "metric": "capex",
+   "metric_label": "Capex (excl. spectrum)",
+   "line": "Business",
+   "prior": 582.0,
+   "current": 616.0,
+   "change": 34.0,
+   "change_pct": 0.058419243986254296,
+   "kind": "reported"
+  },
+  {
+   "metric": "capex",
+   "metric_label": "Capex (excl. spectrum)",
+   "line": "International",
+   "prior": 140.0,
+   "current": 109.0,
+   "change": -31.0,
+   "change_pct": -0.22142857142857142,
+   "kind": "reported"
+  },
+  {
+   "metric": "capex",
+   "metric_label": "Capex (excl. spectrum)",
+   "line": "Openreach",
+   "prior": 2838.0,
+   "current": 3171.0,
+   "change": 333.0,
+   "change_pct": 0.11733615221987315,
+   "kind": "reported"
+  },
+  {
+   "metric": "capex",
+   "metric_label": "Capex (excl. spectrum)",
+   "line": "Other / not disclosed (derived)",
+   "prior": 90.0,
+   "current": 63.0,
+   "change": -27.0,
+   "change_pct": -0.3,
+   "kind": "derived"
+  },
+  {
+   "metric": "capex",
+   "metric_label": "Capex (excl. spectrum)",
+   "line": "Group",
+   "prior": 4857.0,
+   "current": 5114.0,
+   "change": 257.0,
+   "change_pct": 0.05291332098002882,
+   "kind": "reported"
+  },
+  {
+   "metric": "normalised_fcf",
+   "metric_label": "Normalised free cash flow",
+   "line": "Consumer",
+   "prior": 1025.0,
+   "current": 1273.0,
+   "change": 248.0,
+   "change_pct": 0.24195121951219511,
+   "kind": "reported"
+  },
+  {
+   "metric": "normalised_fcf",
+   "metric_label": "Normalised free cash flow",
+   "line": "Business",
+   "prior": 540.0,
+   "current": 530.0,
+   "change": -10.0,
+   "change_pct": -0.018518518518518517,
+   "kind": "reported"
+  },
+  {
+   "metric": "normalised_fcf",
+   "metric_label": "Normalised free cash flow",
+   "line": "International",
+   "prior": -34.0,
+   "current": -117.0,
+   "change": -83.0,
+   "change_pct": -2.4411764705882355,
+   "kind": "reported"
+  },
+  {
+   "metric": "normalised_fcf",
+   "metric_label": "Normalised free cash flow",
+   "line": "Openreach",
+   "prior": 839.0,
+   "current": 792.0,
+   "change": -47.0,
+   "change_pct": -0.05601907032181168,
+   "kind": "reported"
+  },
+  {
+   "metric": "normalised_fcf",
+   "metric_label": "Normalised free cash flow",
+   "line": "Other",
+   "prior": -772.0,
+   "current": -970.0,
+   "change": -198.0,
+   "change_pct": -0.25647668393782386,
+   "kind": "reported"
+  },
+  {
+   "metric": "normalised_fcf",
+   "metric_label": "Normalised free cash flow",
+   "line": "Group",
+   "prior": 1598.0,
+   "current": 1508.0,
+   "change": -90.0,
+   "change_pct": -0.056320400500625784,
+   "kind": "reported"
+  }
+ ],
+ "bridges": {
+  "h1_revenue": [
+   {
+    "label": "H1FY26",
+    "value": 8696.0,
+    "type": "total"
+   },
+   {
+    "label": "Consumer",
+    "value": 99.0,
+    "type": "delta"
+   },
+   {
+    "label": "Business",
+    "value": -15.0,
+    "type": "delta"
+   },
+   {
+    "label": "Openreach",
+    "value": 29.0,
+    "type": "delta"
+   },
+   {
+    "label": "Other",
+    "value": 0.0,
+    "type": "delta"
+   },
+   {
+    "label": "Eliminations",
+    "value": -59.0,
+    "type": "delta"
+   },
+   {
+    "label": "H1FY27",
+    "value": 8750.0,
+    "type": "total"
+   }
+  ],
+  "h1_ebitda": [
+   {
+    "label": "H1FY26",
+    "value": 4060.0,
+    "type": "total"
+   },
+   {
+    "label": "Consumer",
+    "value": -19.0,
+    "type": "delta"
+   },
+   {
+    "label": "Business",
+    "value": -46.0,
+    "type": "delta"
+   },
+   {
+    "label": "Openreach",
+    "value": 90.0,
+    "type": "delta"
+   },
+   {
+    "label": "Other",
+    "value": 12.0,
+    "type": "delta"
+   },
+   {
+    "label": "H1FY27",
+    "value": 4097.0,
+    "type": "total"
+   }
+  ],
+  "fy_revenue": [
+   {
+    "label": "FY25",
+    "value": 20370.0,
+    "type": "total"
+   },
+   {
+    "label": "Consumer",
+    "value": -201.0,
+    "type": "delta"
+   },
+   {
+    "label": "Business",
+    "value": -91.0,
+    "type": "delta"
+   },
+   {
+    "label": "International",
+    "value": -385.0,
+    "type": "delta"
+   },
+   {
+    "label": "Openreach",
+    "value": 34.0,
+    "type": "delta"
+   },
+   {
+    "label": "Other",
+    "value": 1.0,
+    "type": "delta"
+   },
+   {
+    "label": "Eliminations",
+    "value": -82.0,
+    "type": "delta"
+   },
+   {
+    "label": "FY26",
+    "value": 19646.0,
+    "type": "total"
+   }
+  ],
+  "h1_fcf": [
+   {
+    "label": "H1 FY26 nFCF",
+    "value": 569.0,
+    "type": "total"
+   },
+   {
+    "label": "Cash from operations",
+    "value": -301.0,
+    "type": "delta"
+   },
+   {
+    "label": "Cash capex",
+    "value": 15.0,
+    "type": "delta"
+   },
+   {
+    "label": "Interest paid",
+    "value": 52.0,
+    "type": "delta"
+   },
+   {
+    "label": "Lease payments",
+    "value": -17.0,
+    "type": "delta"
+   },
+   {
+    "label": "Tax paid",
+    "value": 2.0,
+    "type": "delta"
+   },
+   {
+    "label": "Pension add-back",
+    "value": -9.0,
+    "type": "delta"
+   },
+   {
+    "label": "Specific items add-back",
+    "value": -53.0,
+    "type": "delta"
+   },
+   {
+    "label": "Other (derived)",
+    "value": -22.0,
+    "type": "delta"
+   },
+   {
+    "label": "H1 FY27 nFCF",
+    "value": 236.0,
+    "type": "total"
+   }
+  ],
+  "fy26_ebitda_to_fcf": [
+   {
+    "label": "Adjusted EBITDA",
+    "value": 8230.0,
+    "type": "total"
+   },
+   {
+    "label": "Cash capex",
+    "value": -5169.0,
+    "type": "delta"
+   },
+   {
+    "label": "Interest paid",
+    "value": -1028.0,
+    "type": "delta"
+   },
+   {
+    "label": "Lease payments",
+    "value": -731.0,
+    "type": "delta"
+   },
+   {
+    "label": "Tax paid",
+    "value": -58.0,
+    "type": "delta"
+   },
+   {
+    "label": "Working capital & other (derived)",
+    "value": 264.0,
+    "type": "delta"
+   },
+   {
+    "label": "Normalised FCF",
+    "value": 1508.0,
+    "type": "total"
+   },
+   {
+    "label": "Pension deficit payments",
+    "value": -790.0,
+    "type": "delta"
+   },
+   {
+    "label": "Specific items (cash)",
+    "value": -415.0,
+    "type": "delta"
+   },
+   {
+    "label": "FCF after pensions & specific items (derived)",
+    "value": 303.0,
+    "type": "total"
+   }
+  ]
+ },
+ "fcf_build": {
+  "H1FY26": {
+   "parts": {
+    "cash_from_operations": 2868.0,
+    "cash_capex": -2533.0,
+    "interest_paid": -437.0,
+    "lease_payments": -335.0,
+    "tax_paid": -15.0,
+    "pension_deficit_payments": 789.0,
+    "specific_items_cash": 210.0,
+    "other": 22.0
+   },
+   "nfcf": 569.0
+  },
+  "H1FY27": {
+   "parts": {
+    "cash_from_operations": 2567.0,
+    "cash_capex": -2518.0,
+    "interest_paid": -385.0,
+    "lease_payments": -352.0,
+    "tax_paid": -13.0,
+    "pension_deficit_payments": 780.0,
+    "specific_items_cash": 157.0,
+    "other": 0.0
+   },
+   "nfcf": 236.0
+  }
+ },
+ "budget_vs_actual": [
+  {
+   "metric": "adj_revenue",
+   "metric_label": "Adjusted revenue",
+   "fy_guidance_low": 17100.0,
+   "fy_guidance_high": 17600.0,
+   "fy_budget_mid": 17350.0,
+   "h1_share": 0.496,
+   "h1_budget": 8605.7,
+   "h1_actual": 8750.0,
+   "variance": 144.3,
+   "variance_pct": 0.016764804912126265,
+   "favourable": true,
+   "h2_required_mid": 8600.0,
+   "h2_required_vs_h1": 0.9828571428571429
+  },
+  {
+   "metric": "adj_ebitda",
+   "metric_label": "Adjusted EBITDA",
+   "fy_guidance_low": 8100.0,
+   "fy_guidance_high": 8200.0,
+   "fy_budget_mid": 8150.0,
+   "h1_share": 0.5022,
+   "h1_budget": 4092.6,
+   "h1_actual": 4097.0,
+   "variance": 4.4,
+   "variance_pct": 0.001065157605246472,
+   "favourable": true,
+   "h2_required_mid": 4053.0,
+   "h2_required_vs_h1": 0.9892604344642422
+  },
+  {
+   "metric": "capex",
+   "metric_label": "Capex (excl. spectrum)",
+   "fy_guidance_low": 4200.0,
+   "fy_guidance_high": 4300.0,
+   "fy_budget_mid": 4250.0,
+   "h1_share": 0.4775,
+   "h1_budget": 2029.5,
+   "h1_actual": 2282.0,
+   "variance": 252.5,
+   "variance_pct": 0.12443120846665036,
+   "favourable": false,
+   "h2_required_mid": 1968.0,
+   "h2_required_vs_h1": 0.8624014022787029
+  },
+  {
+   "metric": "normalised_fcf",
+   "metric_label": "Normalised free cash flow",
+   "fy_guidance_low": 2000.0,
+   "fy_guidance_high": 2000.0,
+   "fy_budget_mid": 2000.0,
+   "h1_share": 0.3502,
+   "h1_budget": 700.3,
+   "h1_actual": 236.0,
+   "variance": -464.3,
+   "variance_pct": -0.6630052724077329,
+   "favourable": false,
+   "h2_required_mid": 1764.0,
+   "h2_required_vs_h1": 7.47457627118644
+  }
+ ],
+ "phasing": {
+  "adj_revenue": {
+   "fy26_continuing_approx": 17532.0,
+   "h1fy26": 8696.0,
+   "share": 0.4960073009354323
+  },
+  "adj_ebitda": {
+   "fy26_continuing_approx": 8085.0,
+   "h1fy26": 4060.0,
+   "share": 0.5021645021645021
+  },
+  "capex": {
+   "fy26_continuing_approx": 5005.0,
+   "h1fy26": 2390.0,
+   "share": 0.4775224775224775
+  },
+  "normalised_fcf": {
+   "fy26_continuing_approx": 1625.0,
+   "h1fy26": 569.0,
+   "share": 0.35015384615384615
+  }
+ },
+ "representation": {
+  "rows": [
+   {
+    "metric": "adj_revenue",
+    "may_low": 19000.0,
+    "may_high": 19500.0,
+    "nov_low": 17100.0,
+    "nov_high": 17600.0,
+    "naive_change_mid": -1900.0,
+    "international_proxy": -1846.0,
+    "unexplained_after_mapping": -54.0
+   },
+   {
+    "metric": "adj_service_revenue",
+    "may_low": 15100.0,
+    "may_high": 15400.0,
+    "nov_low": 15100.0,
+    "nov_high": 15400.0,
+    "naive_change_mid": 0.0,
+    "international_proxy": -0.0,
+    "unexplained_after_mapping": 0.0
+   },
+   {
+    "metric": "adj_ebitda",
+    "may_low": 8200.0,
+    "may_high": 8300.0,
+    "nov_low": 8100.0,
+    "nov_high": 8200.0,
+    "naive_change_mid": -100.0,
+    "international_proxy": -120.0,
+    "unexplained_after_mapping": 20.0
+   },
+   {
+    "metric": "capex",
+    "may_low": 4300.0,
+    "may_high": 4300.0,
+    "nov_low": 4200.0,
+    "nov_high": 4300.0,
+    "naive_change_mid": -50.0,
+    "international_proxy": -109.0,
+    "unexplained_after_mapping": 59.0
+   },
+   {
+    "metric": "normalised_fcf",
+    "may_low": 2000.0,
+    "may_high": 2000.0,
+    "nov_low": 2000.0,
+    "nov_high": 2000.0,
+    "naive_change_mid": 0.0,
+    "international_proxy": 117.0,
+    "unexplained_after_mapping": -117.0
+   }
+  ],
+  "mapping": [
+   {
+    "old_line": "Consumer",
+    "new_line": "Consumer",
+    "treatment": "Continuing; re-presented"
+   },
+   {
+    "old_line": "Business",
+    "new_line": "Business",
+    "treatment": "Continuing; re-presented"
+   },
+   {
+    "old_line": "Openreach",
+    "new_line": "Openreach",
+    "treatment": "Continuing; re-presented"
+   },
+   {
+    "old_line": "International",
+    "new_line": "Discontinued operation",
+    "treatment": "Held separately after the June 2026 agreement to form a 50:50 JV with Verizon; excluded from FY27 guidance"
+   },
+   {
+    "old_line": "Other",
+    "new_line": "Other",
+    "treatment": "Continuing"
+   },
+   {
+    "old_line": "Intra-group eliminations",
+    "new_line": "Intra-group eliminations",
+    "treatment": "Re-presented without International trading"
+   },
+   {
+    "old_line": "(none)",
+    "new_line": "TalkTalk (not consolidated)",
+    "treatment": "Bought 5 Oct 2026; held as a financial asset under a CMA pre-emptive action order; c.\u00a3400m FY27 cash impact; excluded from guidance"
+   }
+  ]
+ },
+ "capex_intensity": [
+  {
+   "label": "BT FY26 (old basis)",
+   "value": 0.26030744171841597
+  },
+  {
+   "label": "BT H1 FY27 (continuing)",
+   "value": 0.2608
+  },
+  {
+   "label": "BT FY27 guidance midpoint",
+   "value": 0.24495677233429394
+  },
+  {
+   "label": "Virgin Media O2 9M 2026",
+   "value": 0.22032512438155688
+  }
+ ],
+ "fttp": {
+  "scenarios": {
+   "base": {
+    "inputs": {
+     "build_cost": 450.0,
+     "connect_cost": 400.0,
+     "wholesale_arpu": 18.0,
+     "incremental_share": 0.5,
+     "opex_saving": 25.0,
+     "terminal_takeup": 0.6,
+     "discount_rate": 0.08,
+     "ebitda_margin": 0.6825525040387722,
+     "network_takeup": 0.41,
+     "calibration_age": 3.0,
+     "horizon_years": 25
+    },
+    "k": 0.38330186101855346,
+    "npv_per_premise": -110.87790382680254,
+    "irr": 0.059768420517584665,
+    "payback_years": 13.758194233888515,
+    "discounted_payback_years": null,
+    "upfront_cost_at_terminal_takeup": 690.0,
+    "mature_annual_margin_per_premise": 59.22532009937805,
+    "depreciation_per_premise": {
+     "20": 22.5,
+     "25": 18.0,
+     "30": 15.0
+    },
+    "cash_flows": [
+     {
+      "year": 0,
+      "takeup": 0.0,
+      "margin": 0.0,
+      "connect": 0.0,
+      "build": -450.0,
+      "cash": -450.0
+     },
+     {
+      "year": 1,
+      "takeup": 0.19103572943397307,
+      "margin": 18.85822010834075,
+      "connect": -76.41429177358923,
+      "build": 0.0,
+      "cash": -57.55607166524848
+     },
+     {
+      "year": 2,
+      "takeup": 0.32124704233399587,
+      "margin": 31.712117159642677,
+      "connect": -52.08452516000912,
+      "build": 0.0,
+      "cash": -20.372408000366445
+     },
+     {
+      "year": 3,
+      "takeup": 0.41,
+      "margin": 40.47342487883683,
+      "connect": -35.501183066401644,
+      "build": 0.0,
+      "cash": 4.972241812435186
+     },
+     {
+      "year": 4,
+      "takeup": 0.4704946476540915,
+      "margin": 46.44519457981141,
+      "connect": -24.197859061636606,
+      "build": 0.0,
+      "cash": 22.2473355181748
+     },
+     {
+      "year": 5,
+      "takeup": 0.511728230072432,
+      "margin": 50.515595312723676,
+      "connect": -16.493432967336187,
+      "build": 0.0,
+      "cash": 34.022162345387486
+     },
+     {
+      "year": 6,
+      "takeup": 0.5398333333333334,
+      "margin": 53.290009423801834,
+      "connect": -11.242041304360573,
+      "build": 0.0,
+      "cash": 42.047968119441265
+     },
+     {
+      "year": 7,
+      "takeup": 0.558989971757129,
+      "margin": 55.18106982911044,
+      "connect": -7.662655369518223,
+      "build": 0.0,
+      "cash": 47.51841445959222
+     },
+     {
+      "year": 8,
+      "takeup": 0.5720472728562701,
+      "margin": 56.470030061199324,
+      "connect": -5.222920439656464,
+      "build": 0.0,
+      "cash": 51.24710962154286
+     },
+     {
+      "year": 9,
+      "takeup": 0.5809472222222222,
+      "margin": 57.348594529707405,
+      "connect": -3.559979746380826,
+      "build": 0.0,
+      "cash": 53.78861478332658
+     },
+     {
+      "year": 10,
+      "takeup": 0.5870134910564242,
+      "margin": 57.94743032472181,
+      "connect": -2.4265075336808106,
+      "build": 0.0,
+      "cash": 55.520922791040995
+     },
+     {
+      "year": 11,
+      "takeup": 0.5911483030711522,
+      "margin": 58.35560106488328,
+      "connect": -1.6539248058911937,
+      "build": 0.0,
+      "cash": 56.70167625899209
+     },
+     {
+      "year": 12,
+      "takeup": 0.5939666203703704,
+      "margin": 58.633813146577516,
+      "connect": -1.1273269196872882,
+      "build": 0.0,
+      "cash": 57.50648622689023
+     },
+     {
+      "year": 13,
+      "takeup": 0.595887605501201,
+      "margin": 58.823444481665405,
+      "connect": -0.7683940523322441,
+      "build": 0.0,
+      "cash": 58.055050429333164
+     },
+     {
+      "year": 14,
+      "takeup": 0.5971969626391982,
+      "margin": 58.95269854938321,
+      "connect": -0.5237428551988721,
+      "build": 0.0,
+      "cash": 58.42895569418434
+     },
+     {
+      "year": 15,
+      "takeup": 0.5980894297839506,
+      "margin": 59.04079904191971,
+      "connect": -0.35698685790097606,
+      "build": 0.0,
+      "cash": 58.683812184018734
+     },
+     {
+      "year": 16,
+      "takeup": 0.5986977417420469,
+      "margin": 59.10084896469754,
+      "connect": -0.2433247832385188,
+      "build": 0.0,
+      "cash": 58.85752418145902
+     },
+     {
+      "year": 17,
+      "takeup": 0.5991123715024127,
+      "margin": 59.141779419474844,
+      "connect": -0.16585190414630802,
+      "build": 0.0,
+      "cash": 58.975927515328536
+     },
+     {
+      "year": 18,
+      "takeup": 0.599394986098251,
+      "margin": 59.16967790877808,
+      "connect": -0.11304583833533499,
+      "build": 0.0,
+      "cash": 59.056632070442745
+     },
+     {
+      "year": 19,
+      "takeup": 0.5995876182183149,
+      "margin": 59.18869371765772,
+      "connect": -0.07705284802552725,
+      "build": 0.0,
+      "cash": 59.1116408696322
+     },
+     {
+      "year": 20,
+      "takeup": 0.5997189176424307,
+      "margin": 59.2016550283372,
+      "connect": -0.05251976964633087,
+      "build": 0.0,
+      "cash": 59.14913525869087
+     },
+     {
+      "year": 21,
+      "takeup": 0.5998084122644461,
+      "margin": 59.210489549949884,
+      "connect": -0.03579784880618497,
+      "build": 0.0,
+      "cash": 59.1746917011437
+     },
+     {
+      "year": 22,
+      "takeup": 0.5998694124357997,
+      "margin": 59.21651122276178,
+      "connect": -0.024400068541430286,
+      "build": 0.0,
+      "cash": 59.19211115422035
+     },
+     {
+      "year": 23,
+      "takeup": 0.5999109905867698,
+      "margin": 59.22061563781028,
+      "connect": -0.01663126038802254,
+      "build": 0.0,
+      "cash": 59.20398437742226
+     },
+     {
+      "year": 24,
+      "takeup": 0.5999393305504079,
+      "margin": 59.22341323632096,
+      "connect": -0.011335985455263042,
+      "build": 0.0,
+      "cash": 59.2120772508657
+     },
+     {
+      "year": 25,
+      "takeup": 0.5999586472713365,
+      "margin": 59.22532009937805,
+      "connect": -0.00772668837143442,
+      "build": 0.0,
+      "cash": 59.21759341100662
+     }
+    ]
+   },
+   "bull": {
+    "inputs": {
+     "build_cost": 380.0,
+     "connect_cost": 320.0,
+     "wholesale_arpu": 20.0,
+     "incremental_share": 0.6,
+     "opex_saving": 35.0,
+     "terminal_takeup": 0.7,
+     "discount_rate": 0.07,
+     "ebitda_margin": 0.6825525040387722,
+     "network_takeup": 0.41,
+     "calibration_age": 3.0,
+     "horizon_years": 25
+    },
+    "k": 0.293733137354295,
+    "npv_per_premise": 317.33242640591186,
+    "irr": 0.12339228044740819,
+    "payback_years": 9.02609172822961,
+    "discounted_payback_years": 12.641502690813555,
+    "upfront_cost_at_terminal_takeup": 604.0,
+    "mature_annual_margin_per_premise": 93.24093638040691,
+    "depreciation_per_premise": {
+     "20": 19.0,
+     "25": 15.2,
+     "30": 12.666666666666666
+    },
+    "cash_flows": [
+     {
+      "year": 0,
+      "takeup": 0.0,
+      "margin": 0.0,
+      "connect": 0.0,
+      "build": -380.0,
+      "cash": -380.0
+     },
+     {
+      "year": 1,
+      "takeup": 0.1781672168922655,
+      "margin": 23.74747371517991,
+      "connect": -57.01350940552496,
+      "build": 0.0,
+      "cash": -33.26603569034505
+     },
+     {
+      "year": 2,
+      "takeup": 0.3109864949629088,
+      "margin": 41.45063128742292,
+      "connect": -42.50216898260586,
+      "build": 0.0,
+      "cash": -1.0515376951829367
+     },
+     {
+      "year": 3,
+      "takeup": 0.41,
+      "margin": 54.647899838449106,
+      "connect": -31.684321611869173,
+      "build": 0.0,
+      "cash": 22.963578226579934
+     },
+     {
+      "year": 4,
+      "takeup": 0.48381213271251,
+      "margin": 64.48613894902364,
+      "connect": -23.61988246800321,
+      "build": 0.0,
+      "cash": 40.86625648102043
+     },
+     {
+      "year": 5,
+      "takeup": 0.5388372621989194,
+      "margin": 71.82030422895289,
+      "connect": -17.608041435650996,
+      "build": 0.0,
+      "cash": 54.212262793301896
+     },
+     {
+      "year": 6,
+      "takeup": 0.5798571428571428,
+      "margin": 77.28774405723517,
+      "connect": -13.126361810631515,
+      "build": 0.0,
+      "cash": 64.16138224660367
+     },
+     {
+      "year": 7,
+      "takeup": 0.6104364549808969,
+      "margin": 81.36358597447318,
+      "connect": -9.785379879601308,
+      "build": 0.0,
+      "cash": 71.57820609487187
+     },
+     {
+      "year": 8,
+      "takeup": 0.633232580053838,
+      "margin": 84.40202587615816,
+      "connect": -7.294760023341134,
+      "build": 0.0,
+      "cash": 77.10726585281702
+     },
+     {
+      "year": 9,
+      "takeup": 0.6502265306122449,
+      "margin": 86.66710809073226,
+      "connect": -5.438064178690212,
+      "build": 0.0,
+      "cash": 81.22904391204204
+     },
+     {
+      "year": 10,
+      "takeup": 0.6628951027778002,
+      "margin": 88.35567117073086,
+      "connect": -4.05394309297769,
+      "build": 0.0,
+      "cash": 84.30172807775317
+     },
+     {
+      "year": 11,
+      "takeup": 0.67233921173659,
+      "margin": 89.61445341571462,
+      "connect": -3.0221148668127285,
+      "build": 0.0,
+      "cash": 86.59233854890189
+     },
+     {
+      "year": 12,
+      "takeup": 0.6793795626822158,
+      "margin": 90.55284461889534,
+      "connect": -2.252912302600265,
+      "build": 0.0,
+      "cash": 88.29993231629507
+     },
+     {
+      "year": 13,
+      "takeup": 0.6846279711508029,
+      "margin": 91.25239218060902,
+      "connect": -1.6794907099478706,
+      "build": 0.0,
+      "cash": 89.57290147066115
+     },
+     {
+      "year": 14,
+      "takeup": 0.6885405305765873,
+      "margin": 91.77388768210231,
+      "connect": -1.2520190162510048,
+      "build": 0.0,
+      "cash": 90.52186866585131
+     },
+     {
+      "year": 15,
+      "takeup": 0.6914572473969179,
+      "margin": 92.16264975199145,
+      "connect": -0.933349382505817,
+      "build": 0.0,
+      "cash": 91.22930036948563
+     },
+     {
+      "year": 16,
+      "takeup": 0.6936315880481897,
+      "margin": 92.45246231327285,
+      "connect": -0.6957890084069618,
+      "build": 0.0,
+      "cash": 91.75667330486588
+     },
+     {
+      "year": 17,
+      "takeup": 0.6952525055245862,
+      "margin": 92.66851044960579,
+      "connect": -0.5186935924468727,
+      "build": 0.0,
+      "cash": 92.14981685715892
+     },
+     {
+      "year": 18,
+      "takeup": 0.6964608596358659,
+      "margin": 92.82956902141699,
+      "connect": -0.3866733156095137,
+      "build": 0.0,
+      "cash": 92.44289570580747
+     },
+     {
+      "year": 19,
+      "takeup": 0.6973616579056785,
+      "margin": 92.94963422537641,
+      "connect": -0.2882554463400311,
+      "build": 0.0,
+      "cash": 92.66137877903638
+     },
+     {
+      "year": 20,
+      "takeup": 0.6980331808601856,
+      "margin": 93.03913988185721,
+      "connect": -0.2148873454422784,
+      "build": 0.0,
+      "cash": 92.82425253641493
+     },
+     {
+      "year": 21,
+      "takeup": 0.6985337847062874,
+      "margin": 93.10586414732187,
+      "connect": -0.16019323075255443,
+      "build": 0.0,
+      "cash": 92.94567091656931
+     },
+     {
+      "year": 22,
+      "takeup": 0.6989069725609239,
+      "margin": 93.15560544610506,
+      "connect": -0.11942011348370585,
+      "build": 0.0,
+      "cash": 93.03618533262136
+     },
+     {
+      "year": 23,
+      "takeup": 0.6991851749277912,
+      "margin": 93.19268636093281,
+      "connect": -0.08902475739752447,
+      "build": 0.0,
+      "cash": 93.10366160353529
+     },
+     {
+      "year": 24,
+      "takeup": 0.6993925679497476,
+      "margin": 93.22032927091102,
+      "connect": -0.06636576702604202,
+      "build": 0.0,
+      "cash": 93.15396350388498
+     },
+     {
+      "year": 25,
+      "takeup": 0.6995471743466685,
+      "margin": 93.24093638040691,
+      "connect": -0.04947404701468372,
+      "build": 0.0,
+      "cash": 93.19146233339222
+     }
+    ]
+   },
+   "bear": {
+    "inputs": {
+     "build_cost": 550.0,
+     "connect_cost": 480.0,
+     "wholesale_arpu": 16.0,
+     "incremental_share": 0.4,
+     "opex_saving": 15.0,
+     "terminal_takeup": 0.5,
+     "discount_rate": 0.09,
+     "ebitda_margin": 0.6825525040387722,
+     "network_takeup": 0.41,
+     "calibration_age": 3.0,
+     "horizon_years": 25
+    },
+    "k": 0.5715994760306421,
+    "npv_per_premise": -453.9954322092523,
+    "irr": 0.0008840236191349547,
+    "payback_years": 24.732017556928,
+    "discounted_payback_years": null,
+    "upfront_cost_at_terminal_takeup": 790.0,
+    "mature_annual_margin_per_premise": 33.709995180352855,
+    "depreciation_per_premise": {
+     "20": 27.5,
+     "25": 22.0,
+     "30": 18.333333333333332
+    },
+    "cash_flows": [
+     {
+      "year": 0,
+      "takeup": 0.0,
+      "margin": 0.0,
+      "connect": 0.0,
+      "build": -550.0,
+      "cash": -550.0
+     },
+     {
+      "year": 1,
+      "takeup": 0.21768919133569142,
+      "margin": 14.676612313428771,
+      "connect": -104.49081184113189,
+      "build": 0.0,
+      "cash": -89.81419952770311
+     },
+     {
+      "year": 2,
+      "takeup": 0.3406012146226083,
+      "margin": 22.963344894742022,
+      "connect": -58.9977711777201,
+      "build": 0.0,
+      "cash": -36.034426282978075
+     },
+     {
+      "year": 3,
+      "takeup": 0.41,
+      "margin": 27.642213247172858,
+      "connect": -33.311416981148014,
+      "build": 0.0,
+      "cash": -5.669203733975156
+     },
+     {
+      "year": 4,
+      "takeup": 0.4491840544404244,
+      "margin": 30.284003463590036,
+      "connect": -18.80834613140373,
+      "build": 0.0,
+      "cash": 11.475657332186305
+     },
+     {
+      "year": 5,
+      "takeup": 0.4713082186320695,
+      "margin": 31.775615328226422,
+      "connect": -10.619598811989643,
+      "build": 0.0,
+      "cash": 21.15601651623678
+     },
+     {
+      "year": 6,
+      "takeup": 0.4838,
+      "margin": 32.617811631663976,
+      "connect": -5.9960550566066395,
+      "build": 0.0,
+      "cash": 26.621756575057336
+     },
+     {
+      "year": 7,
+      "takeup": 0.49085312979927637,
+      "margin": 33.09333387061906,
+      "connect": -3.385502303652652,
+      "build": 0.0,
+      "cash": 29.707831566966412
+     },
+     {
+      "year": 8,
+      "takeup": 0.4948354793537725,
+      "margin": 33.36182400625361,
+      "connect": -1.9115277861581337,
+      "build": 0.0,
+      "cash": 31.45029622009548
+     },
+     {
+      "year": 9,
+      "takeup": 0.49708399999999997,
+      "margin": 33.513419340872375,
+      "connect": -1.0792899101891962,
+      "build": 0.0,
+      "cash": 32.43412943068318
+     },
+     {
+      "year": 10,
+      "takeup": 0.49835356336386977,
+      "margin": 33.59901334388429,
+      "connect": -0.6093904146575024,
+      "build": 0.0,
+      "cash": 32.98962292922678
+     },
+     {
+      "year": 11,
+      "takeup": 0.49907038628367906,
+      "margin": 33.64734156829851,
+      "connect": -0.34407500150845927,
+      "build": 0.0,
+      "cash": 33.30326656679005
+     },
+     {
+      "year": 12,
+      "takeup": 0.49947512,
+      "margin": 33.67462872852988,
+      "connect": -0.19427218383404998,
+      "build": 0.0,
+      "cash": 33.48035654469583
+     },
+     {
+      "year": 13,
+      "takeup": 0.49970364140549656,
+      "margin": 33.69003564907203,
+      "connect": -0.1096902746383499,
+      "build": 0.0,
+      "cash": 33.580345374433676
+     },
+     {
+      "year": 14,
+      "takeup": 0.4998326695310622,
+      "margin": 33.69873472946659,
+      "connect": -0.061933500271509345,
+      "build": 0.0,
+      "cash": 33.63680122919508
+     },
+     {
+      "year": 15,
+      "takeup": 0.4999055216,
+      "margin": 33.70364641830824,
+      "connect": -0.03496899309014978,
+      "build": 0.0,
+      "cash": 33.66867742521809
+     },
+     {
+      "year": 16,
+      "takeup": 0.4999466554529894,
+      "margin": 33.70641966400582,
+      "connect": -0.01974424943489872,
+      "build": 0.0,
+      "cash": 33.68667541457092
+     },
+     {
+      "year": 17,
+      "takeup": 0.4999698805155912,
+      "margin": 33.707985498476845,
+      "connect": -0.011148030048877544,
+      "build": 0.0,
+      "cash": 33.696837468427965
+     },
+     {
+      "year": 18,
+      "takeup": 0.499982993888,
+      "margin": 33.70886960246834,
+      "connect": -0.006294418756214171,
+      "build": 0.0,
+      "cash": 33.70257518371213
+     },
+     {
+      "year": 19,
+      "takeup": 0.4999903979815381,
+      "margin": 33.70936878669391,
+      "connect": -0.0035539648982929606,
+      "build": 0.0,
+      "cash": 33.70581482179561
+     },
+     {
+      "year": 20,
+      "takeup": 0.49999457849280643,
+      "margin": 33.709650636898694,
+      "connect": -0.0020066454087963592,
+      "build": 0.0,
+      "cash": 33.707643991489896
+     },
+     {
+      "year": 21,
+      "takeup": 0.49999693889984,
+      "margin": 33.70980977561716,
+      "connect": -0.001132995376105228,
+      "build": 0.0,
+      "cash": 33.708676780241056
+     },
+     {
+      "year": 22,
+      "takeup": 0.49999827163667687,
+      "margin": 33.70989962877776,
+      "connect": -0.0006397136817071214,
+      "build": 0.0,
+      "cash": 33.709259915096055
+     },
+     {
+      "year": 23,
+      "takeup": 0.49999902412870517,
+      "margin": 33.70995036181462,
+      "connect": -0.00036119617358387757,
+      "build": 0.0,
+      "cash": 33.709589165641034
+     },
+     {
+      "year": 24,
+      "takeup": 0.4999994490019712,
+      "margin": 33.709979006783946,
+      "connect": -0.00020393916768668419,
+      "build": 0.0,
+      "cash": 33.70977506761626
+     },
+     {
+      "year": 25,
+      "takeup": 0.49999968889460183,
+      "margin": 33.709995180352855,
+      "connect": -0.00011514846271154511,
+      "build": 0.0,
+      "cash": 33.709880031890144
+     }
+    ]
+   }
+  },
+  "sensitivity": {
+   "takeups": [
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75
+   ],
+   "build_costs": [
+    300.0,
+    375.0,
+    450.0,
+    525.0,
+    600.0
+   ],
+   "npv": [
+    [
+     -14.365309448235628,
+     -89.36530944823564,
+     -164.36530944823562,
+     -239.36530944823562,
+     -314.3653094482356
+    ],
+    [
+     3.8551515872455333,
+     -71.14484841275447,
+     -146.14484841275447,
+     -221.14484841275447,
+     -296.14484841275447
+    ],
+    [
+     21.90521543495563,
+     -53.09478456504437,
+     -128.09478456504436,
+     -203.09478456504436,
+     -278.0947845650444
+    ],
+    [
+     39.12209617319746,
+     -35.87790382680254,
+     -110.87790382680254,
+     -185.87790382680254,
+     -260.87790382680254
+    ],
+    [
+     55.37151917531163,
+     -19.62848082468837,
+     -94.62848082468837,
+     -169.62848082468838,
+     -244.62848082468838
+    ],
+    [
+     70.64385162437497,
+     -4.356148375625022,
+     -79.35614837562503,
+     -154.35614837562503,
+     -229.35614837562503
+    ],
+    [
+     84.9723873642712,
+     9.972387364271203,
+     -65.0276126357288,
+     -140.0276126357288,
+     -215.0276126357288
+    ]
+   ]
+  },
+  "tornado": [
+   {
+    "driver": "build_cost",
+    "label": "Build cost per premise (\u00a3)",
+    "bear_value": 550.0,
+    "bull_value": 380.0,
+    "npv_bear": -210.87790382680254,
+    "npv_bull": -40.87790382680254,
+    "swing": 170.0,
+    "base_npv": -110.87790382680254
+   },
+   {
+    "driver": "incremental_share",
+    "label": "Incremental revenue share",
+    "bear_value": 0.4,
+    "bull_value": 0.6,
+    "npv_bear": -190.17150578153857,
+    "npv_bull": -31.584301872066487,
+    "swing": 158.5872039094721,
+    "base_npv": -110.87790382680254
+   },
+   {
+    "driver": "opex_saving",
+    "label": "Opex saving per line (\u00a3/yr)",
+    "bear_value": 15.0,
+    "bull_value": 35.0,
+    "npv_bear": -164.66131343668815,
+    "npv_bull": -57.094494216916914,
+    "swing": 107.56681921977123,
+    "base_npv": -110.87790382680254
+   },
+   {
+    "driver": "discount_rate",
+    "label": "Discount rate",
+    "bear_value": 0.09,
+    "bull_value": 0.07,
+    "npv_bear": -154.17573466804555,
+    "npv_bull": -60.45043256385863,
+    "swing": 93.72530210418692,
+    "base_npv": -110.87790382680254
+   },
+   {
+    "driver": "wholesale_arpu",
+    "label": "Wholesale ARPU (\u00a3/month)",
+    "bear_value": 16.0,
+    "bull_value": 20.0,
+    "npv_bear": -154.92990491276703,
+    "npv_bull": -66.82590274083806,
+    "swing": 88.10400217192897,
+    "base_npv": -110.87790382680254
+   },
+   {
+    "driver": "connect_cost",
+    "label": "Connection cost (\u00a3)",
+    "bear_value": 480.0,
+    "bull_value": 320.0,
+    "npv_bear": -149.23879135184188,
+    "npv_bull": -72.51701630176316,
+    "swing": 76.72177505007872,
+    "base_npv": -110.87790382680254
+   },
+   {
+    "driver": "terminal_takeup",
+    "label": "Terminal take-up",
+    "bear_value": 0.5,
+    "bull_value": 0.7,
+    "npv_bear": -146.14484841275447,
+    "npv_bull": -79.35614837562503,
+    "swing": 66.78870003712944,
+    "base_npv": -110.87790382680254
+   }
+  ],
+  "kpis": [
+   {
+    "period": "FY26",
+    "premises_passed_m": 23.0,
+    "connections_m": 8.8,
+    "built_in_period_m": 4.8,
+    "net_adds_m": 2.2,
+    "takeup_derived": 0.3826086956521739,
+    "takeup_reported_pct": 38.0,
+    "line_losses_k": 825.0
+   },
+   {
+    "period": "H1FY27",
+    "premises_passed_m": 24.1,
+    "connections_m": 9.9,
+    "built_in_period_m": 1.2,
+    "net_adds_m": 1.1,
+    "takeup_derived": 0.4107883817427386,
+    "takeup_reported_pct": 41.0,
+    "line_losses_k": 366.0
+   }
+  ],
+  "capex_split": [
+   {
+    "period": "FY26",
+    "openreach_capex": 3171.0,
+    "build": 2160.0,
+    "connections": 880.0,
+    "other_residual": 131.0,
+    "naive_capex_per_premise_built": 660.625
+   },
+   {
+    "period": "H1FY27",
+    "openreach_capex": 1419.0,
+    "build": 540.0,
+    "connections": 440.0,
+    "other_residual": 439.0,
+    "naive_capex_per_premise_built": 1182.5
+   }
+  ],
+  "naive_capex_per_premise": 660.625,
+  "ebitda_margin": 0.6825525040387722,
+  "market": {
+   "uk_full_fibre_coverage_pct": 84.0,
+   "uk_full_fibre_homes_m": 25.8,
+   "uk_gigabit_coverage_pct": 90.0,
+   "uk_full_fibre_takeup_pct": 51.0,
+   "vmo2_ytd_revenue": 7215.7,
+   "vmo2_ytd_capex": 1589.8,
+   "openreach_build_cost_low_2021": 250.0,
+   "openreach_build_cost_high_2021": 300.0
+  },
+  "notes": {
+   "build_cost_note": "GBP per premise passed. BT said 250-300 in Nov 2021 (The Register). Base 450 reflects inflation and a more rural mix late in the build; it is calibrated so the H1 FY27 Openreach capex split leaves a plausible non-build residual.",
+   "connect_cost_note": "GBP per new FTTP connection. Not disclosed by BT; assumption.",
+   "wholesale_arpu_note": "GBP per FTTP line per month, wholesale. Not disclosed per line; assumption to be checked against Openreach's published price list.",
+   "incremental_share_note": "Share of FTTP rental that is new revenue rather than copper revenue it replaces.",
+   "opex_saving_note": "GBP per migrated line per year from lower faults and copper retirement; assumption.",
+   "ebitda_margin_source": "Openreach FY26 adjusted EBITDA / revenue = 4,225 / 6,190 = 68.3% (derived)"
+  }
+ },
+ "forecast": {
+  "base": {
+   "scenario": "base",
+   "years": [
+    {
+     "year": "FY27E",
+     "revenue_by_unit": {
+      "Consumer": 9566.0,
+      "Business": 5148.0,
+      "Openreach": 6320.0,
+      "Other": 12.0,
+      "Eliminations": -3546.0
+     },
+     "adj_revenue": 17500.0,
+     "ebitda_by_unit": {
+      "Consumer": 2510.0,
+      "Business": 1202.0,
+      "Openreach": 4476.0
+     },
+     "adj_ebitda": 8194.0,
+     "openreach_capex": 2663.0,
+     "non_openreach_capex": 1726.0,
+     "capex": 4389.0,
+     "interest": 770.0,
+     "leases": 704.0,
+     "tax": 26.0,
+     "wc_other": -300,
+     "normalised_fcf": 2005.0,
+     "capex_intensity": 0.25079999999999997,
+     "premises_passed_m": 25.0,
+     "built_m": 2.1,
+     "connections_m": 10.9,
+     "takeup": 0.436
+    },
+    {
+     "year": "FY28E",
+     "revenue_by_unit": {
+      "Consumer": 9661.7,
+      "Business": 5096.5,
+      "Openreach": 6446.4,
+      "Other": 12.0,
+      "Eliminations": -3616.9
+     },
+     "adj_revenue": 17599.7,
+     "ebitda_by_unit": {
+      "Consumer": 2535.1,
+      "Business": 1190.0,
+      "Openreach": 4597.8
+     },
+     "adj_ebitda": 8328.8,
+     "openreach_capex": 2605.0,
+     "non_openreach_capex": 1674.2,
+     "capex": 4279.2,
+     "interest": 770.0,
+     "leases": 704.0,
+     "tax": 26.0,
+     "wc_other": -150,
+     "normalised_fcf": 2399.6,
+     "capex_intensity": 0.24314219706517054,
+     "premises_passed_m": 27.0,
+     "built_m": 2.0,
+     "connections_m": 12.9,
+     "takeup": 0.4777777777777778
+    },
+    {
+     "year": "FY29E",
+     "revenue_by_unit": {
+      "Consumer": 9758.3,
+      "Business": 5045.6,
+      "Openreach": 6575.3,
+      "Other": 12.0,
+      "Eliminations": -3689.3
+     },
+     "adj_revenue": 17701.9,
+     "ebitda_by_unit": {
+      "Consumer": 2560.5,
+      "Business": 1178.1,
+      "Openreach": 4722.6
+     },
+     "adj_ebitda": 8467.1,
+     "openreach_capex": 2314.1,
+     "non_openreach_capex": 1624.0,
+     "capex": 3938.1,
+     "interest": 770.0,
+     "leases": 704.0,
+     "tax": 26.0,
+     "wc_other": -100,
+     "normalised_fcf": 2929.0,
+     "capex_intensity": 0.22246768299065733,
+     "premises_passed_m": 28.5,
+     "built_m": 1.5,
+     "connections_m": 14.7,
+     "takeup": 0.5157894736842106
+    }
+   ],
+   "residual_openreach_capex_h1": 439.0,
+   "excludes": "TalkTalk (not consolidated; c.\u00a3400m FY27 cash impact per BT)"
+  },
+  "bull": {
+   "scenario": "bull",
+   "years": [
+    {
+     "year": "FY27E",
+     "revenue_by_unit": {
+      "Consumer": 9566.0,
+      "Business": 5148.0,
+      "Openreach": 6320.0,
+      "Other": 12.0,
+      "Eliminations": -3546.0
+     },
+     "adj_revenue": 17500.0,
+     "ebitda_by_unit": {
+      "Consumer": 2510.0,
+      "Business": 1202.0,
+      "Openreach": 4476.0
+     },
+     "adj_ebitda": 8194.0,
+     "openreach_capex": 2692.0,
+     "non_openreach_capex": 1726.0,
+     "capex": 4418.0,
+     "interest": 770.0,
+     "leases": 704.0,
+     "tax": 26.0,
+     "wc_other": -200,
+     "normalised_fcf": 2076.0,
+     "capex_intensity": 0.2524571428571429,
+     "premises_passed_m": 25.0,
+     "built_m": 2.1,
+     "connections_m": 10.9,
+     "takeup": 0.436
+    },
+    {
+     "year": "FY28E",
+     "revenue_by_unit": {
+      "Consumer": 9757.3,
+      "Business": 5148.0,
+      "Openreach": 6509.6,
+      "Other": 12.0,
+      "Eliminations": -3652.4
+     },
+     "adj_revenue": 17774.5,
+     "ebitda_by_unit": {
+      "Consumer": 2560.2,
+      "Business": 1202.0,
+      "Openreach": 4662.4
+     },
+     "adj_ebitda": 8430.6,
+     "openreach_capex": 2637.2,
+     "non_openreach_capex": 1674.2,
+     "capex": 4311.4,
+     "interest": 770.0,
+     "leases": 704.0,
+     "tax": 26.0,
+     "wc_other": -50,
+     "normalised_fcf": 2569.1,
+     "capex_intensity": 0.24256155152257108,
+     "premises_passed_m": 27.0,
+     "built_m": 2.0,
+     "connections_m": 12.9,
+     "takeup": 0.4777777777777778
+    },
+    {
+     "year": "FY29E",
+     "revenue_by_unit": {
+      "Consumer": 9952.5,
+      "Business": 5148.0,
+      "Openreach": 6704.9,
+      "Other": 12.0,
+      "Eliminations": -3762.0
+     },
+     "adj_revenue": 18055.4,
+     "ebitda_by_unit": {
+      "Consumer": 2611.4,
+      "Business": 1202.0,
+      "Openreach": 4855.9
+     },
+     "adj_ebitda": 8675.3,
+     "openreach_capex": 2391.0,
+     "non_openreach_capex": 1624.0,
+     "capex": 4015.0,
+     "interest": 770.0,
+     "leases": 704.0,
+     "tax": 26.0,
+     "wc_other": 0,
+     "normalised_fcf": 3160.2,
+     "capex_intensity": 0.22237229487483612,
+     "premises_passed_m": 28.5,
+     "built_m": 1.5,
+     "connections_m": 14.7,
+     "takeup": 0.5157894736842106
+    }
+   ],
+   "residual_openreach_capex_h1": 611.0,
+   "excludes": "TalkTalk (not consolidated; c.\u00a3400m FY27 cash impact per BT)"
+  },
+  "bear": {
+   "scenario": "bear",
+   "years": [
+    {
+     "year": "FY27E",
+     "revenue_by_unit": {
+      "Consumer": 9566.0,
+      "Business": 5148.0,
+      "Openreach": 6320.0,
+      "Other": 12.0,
+      "Eliminations": -3546.0
+     },
+     "adj_revenue": 17500.0,
+     "ebitda_by_unit": {
+      "Consumer": 2510.0,
+      "Business": 1202.0,
+      "Openreach": 4476.0
+     },
+     "adj_ebitda": 8194.0,
+     "openreach_capex": 2625.0,
+     "non_openreach_capex": 1726.0,
+     "capex": 4351.0,
+     "interest": 770.0,
+     "leases": 704.0,
+     "tax": 26.0,
+     "wc_other": -400,
+     "normalised_fcf": 1943.0,
+     "capex_intensity": 0.24862857142857137,
+     "premises_passed_m": 25.0,
+     "built_m": 2.1,
+     "connections_m": 10.9,
+     "takeup": 0.436
+    },
+    {
+     "year": "FY28E",
+     "revenue_by_unit": {
+      "Consumer": 9566.0,
+      "Business": 5019.3,
+      "Openreach": 6383.2,
+      "Other": 12.0,
+      "Eliminations": -3581.5
+     },
+     "adj_revenue": 17399.0,
+     "ebitda_by_unit": {
+      "Consumer": 2510.0,
+      "Business": 1172.0,
+      "Openreach": 4533.5
+     },
+     "adj_ebitda": 8221.5,
+     "openreach_capex": 2577.0,
+     "non_openreach_capex": 1674.2,
+     "capex": 4251.2,
+     "interest": 770.0,
+     "leases": 704.0,
+     "tax": 26.0,
+     "wc_other": -250,
+     "normalised_fcf": 2220.3,
+     "capex_intensity": 0.2443364691385272,
+     "premises_passed_m": 27.0,
+     "built_m": 2.0,
+     "connections_m": 12.9,
+     "takeup": 0.4777777777777778
+    },
+    {
+     "year": "FY29E",
+     "revenue_by_unit": {
+      "Consumer": 9566.0,
+      "Business": 4893.8,
+      "Openreach": 6447.0,
+      "Other": 12.0,
+      "Eliminations": -3617.3
+     },
+     "adj_revenue": 17301.6,
+     "ebitda_by_unit": {
+      "Consumer": 2510.0,
+      "Business": 1142.7,
+      "Openreach": 4591.8
+     },
+     "adj_ebitda": 8250.4,
+     "openreach_capex": 2235.6,
+     "non_openreach_capex": 1624.0,
+     "capex": 3859.6,
+     "interest": 770.0,
+     "leases": 704.0,
+     "tax": 26.0,
+     "wc_other": -200,
+     "normalised_fcf": 2690.9,
+     "capex_intensity": 0.22307540916405247,
+     "premises_passed_m": 28.5,
+     "built_m": 1.5,
+     "connections_m": 14.7,
+     "takeup": 0.5157894736842106
+    }
+   ],
+   "residual_openreach_capex_h1": 231.0,
+   "excludes": "TalkTalk (not consolidated; c.\u00a3400m FY27 cash impact per BT)"
+  }
+ },
+ "controls": [
+  {
+   "id": "C01",
+   "area": "Reconciliation",
+   "check": "adj_revenue: units + Other + eliminations = group",
+   "status": "pass",
+   "detail": "FY25: diff +0; FY26: diff +0; H1FY26: diff +0; H1FY27: diff +0",
+   "catches": "A unit typed wrong, or a 'totals = sum of units' check that forgets intra-group trading"
+  },
+  {
+   "id": "C02",
+   "area": "Reconciliation",
+   "check": "adj_ebitda: units + Other + eliminations = group",
+   "status": "pass",
+   "detail": "FY25: diff +0; FY26: diff +0; H1FY26: diff +0; H1FY27: diff +0",
+   "catches": "A unit typed wrong, or a 'totals = sum of units' check that forgets intra-group trading"
+  },
+  {
+   "id": "C03",
+   "area": "Reconciliation",
+   "check": "normalised_fcf: units + Other + eliminations = group",
+   "status": "pass",
+   "detail": "FY25: diff +0; FY26: diff +0; H1FY26: diff +0; H1FY27: diff +0",
+   "catches": "A unit typed wrong, or a 'totals = sum of units' check that forgets intra-group trading"
+  },
+  {
+   "id": "C04",
+   "area": "Reconciliation",
+   "check": "Capex: undisclosed Other line is shown, not hidden, and under 2% of group",
+   "status": "pass",
+   "detail": "FY25: \u00a390m (1.9%); FY26: \u00a363m (1.2%); H1FY26: \u00a326m (1.1%); H1FY27: \u00a336m (1.6%)",
+   "catches": "A unit capex figure taken from the wrong table (e.g. incl. spectrum)"
+  },
+  {
+   "id": "C05",
+   "area": "Traceability",
+   "check": "Every reported figure has a source document and page",
+   "status": "pass",
+   "detail": "143 facts, 0 without a page",
+   "catches": "A number nobody can tie back to BT's release"
+  },
+  {
+   "id": "C06",
+   "area": "Consistency",
+   "check": "H1 figures are on the continuing (re-presented) basis only",
+   "status": "pass",
+   "detail": "0 H1 rows on the old basis",
+   "catches": "Comparing an old-basis H1 FY26 (with International) to continuing H1 FY27"
+  },
+  {
+   "id": "C07",
+   "area": "Data quality",
+   "check": "Signs: revenue and capex positive, eliminations negative",
+   "status": "pass",
+   "detail": "0 non-positive revenue/capex rows, 0 non-negative elimination rows",
+   "catches": "A capex outflow keyed as a negative number"
+  },
+  {
+   "id": "C08",
+   "area": "KPIs",
+   "check": "FTTP take-up = connections / premises passed (vs reported %)",
+   "status": "pass",
+   "detail": "FY26: 38.3% derived vs 38% reported; H1FY27: 41.1% derived vs 41% reported",
+   "catches": "A premises or connections figure from the wrong date"
+  },
+  {
+   "id": "C09",
+   "area": "Cash",
+   "check": "H1 normalised FCF rebuilt from the cash flow statement",
+   "status": "pass",
+   "detail": "H1FY26: unexplained \u00a3+22m; H1FY27: unexplained \u00a3+0m",
+   "catches": "Pension deficit payments counted inside normalised FCF (BT defines nFCF before them)"
+  },
+  {
+   "id": "C10",
+   "area": "Cash",
+   "check": "FY26 EBITDA-to-nFCF residual (working capital & other) is under 5% of EBITDA",
+   "status": "pass",
+   "detail": "Residual \u00a3+264m = 3.2% of EBITDA",
+   "catches": "A missing cash line (e.g. spectrum, leases) in the FCF bridge"
+  },
+  {
+   "id": "C11",
+   "area": "Re-presentation",
+   "check": "May-to-Nov FY27 revenue guidance change is explained by International",
+   "status": "pass",
+   "detail": "Naive change \u00a3-1900m; International FY27 run-rate \u00a31846m; unexplained \u00a3-54m",
+   "catches": "Reporting a \u00a31.9bn 'guidance cut' that is really a change of basis"
+  },
+  {
+   "id": "C12",
+   "area": "Forecast flag",
+   "check": "FY27E adj_revenue sits inside BT's Nov 2026 guidance range",
+   "status": "pass",
+   "detail": "FY27E \u00a317,500m vs \u00a317,100m to \u00a317,600m",
+   "catches": "A forecast that drifts from what management has told the market"
+  },
+  {
+   "id": "C13",
+   "area": "Forecast flag",
+   "check": "FY27E adj_ebitda sits inside BT's Nov 2026 guidance range",
+   "status": "pass",
+   "detail": "FY27E \u00a38,194m vs \u00a38,100m to \u00a38,200m",
+   "catches": "A forecast that drifts from what management has told the market"
+  },
+  {
+   "id": "C14",
+   "area": "Forecast flag",
+   "check": "FY27E capex sits inside BT's Nov 2026 guidance range",
+   "status": "warn",
+   "detail": "FY27E \u00a34,389m vs \u00a34,200m to \u00a34,300m",
+   "catches": "A forecast that drifts from what management has told the market"
+  },
+  {
+   "id": "C15",
+   "area": "Forecast flag",
+   "check": "FY27E normalised_fcf sits inside BT's Nov 2026 guidance range",
+   "status": "pass",
+   "detail": "FY27E \u00a32,005m vs \u00a31,900m to \u00a32,100m",
+   "catches": "A forecast that drifts from what management has told the market"
+  },
+  {
+   "id": "C16",
+   "area": "Forecast flag",
+   "check": "FY29E capex is over \u00a31bn below FY26 (BT's mid-term outlook)",
+   "status": "pass",
+   "detail": "FY29E \u00a33,938m vs FY26 \u00a35,114m (gap \u00a31,176m)",
+   "catches": "A build plan that breaks the capex promise"
+  },
+  {
+   "id": "C17",
+   "area": "Data quality",
+   "check": "Guidance ranges: low <= high",
+   "status": "pass",
+   "detail": "10 guidance rows",
+   "catches": "Low and high keyed the wrong way round"
+  }
+ ],
+ "controls_summary": {
+  "pass": 16,
+  "warn": 1,
+  "fail": 0
+ },
+ "commentary": [
+  "Revenue up \u00a354m: Consumer +\u00a399m and Openreach +\u00a329m outweigh Business.",
+  "EBITDA up \u00a337m: Openreach +\u00a390m (cost and pricing) against Business \u2212\u00a346m.",
+  "Capex \u00a3108m lower as the full-fibre build slows from its FY26 peak toward 25m premises.",
+  "Normalised FCF down \u00a3333m, driven by \u00a3301m lower cash from operations (working capital timing).",
+  "Against phased guidance, revenue is \u00a3144m ahead and EBITDA on plan; nFCF needs \u00a31,764m in H2.",
+  "International is now discontinued; TalkTalk is not consolidated and sits outside guidance."
+ ],
+ "guidance": [
+  {
+   "issued": "2026-05-21",
+   "basis": "old",
+   "metric": "adj_revenue",
+   "low": 19000,
+   "high": 19500,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "4",
+   "note": "FY27 outlook incl. International"
+  },
+  {
+   "issued": "2026-05-21",
+   "basis": "old",
+   "metric": "adj_service_revenue",
+   "low": 15100,
+   "high": 15400,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "4",
+   "note": "UK service revenue"
+  },
+  {
+   "issued": "2026-05-21",
+   "basis": "old",
+   "metric": "adj_ebitda",
+   "low": 8200,
+   "high": 8300,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "4",
+   "note": ""
+  },
+  {
+   "issued": "2026-05-21",
+   "basis": "old",
+   "metric": "capex",
+   "low": 4300,
+   "high": 4300,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "4",
+   "note": "c. \u00a34.3bn excl. spectrum"
+  },
+  {
+   "issued": "2026-05-21",
+   "basis": "old",
+   "metric": "normalised_fcf",
+   "low": 2000,
+   "high": 2000,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "4",
+   "note": "c. \u00a32.0bn"
+  },
+  {
+   "issued": "2026-11-05",
+   "basis": "continuing",
+   "metric": "adj_revenue",
+   "low": 17100,
+   "high": 17600,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "4",
+   "note": "Continuing; excludes TalkTalk"
+  },
+  {
+   "issued": "2026-11-05",
+   "basis": "continuing",
+   "metric": "adj_service_revenue",
+   "low": 15100,
+   "high": 15400,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "4",
+   "note": ""
+  },
+  {
+   "issued": "2026-11-05",
+   "basis": "continuing",
+   "metric": "adj_ebitda",
+   "low": 8100,
+   "high": 8200,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "4",
+   "note": ""
+  },
+  {
+   "issued": "2026-11-05",
+   "basis": "continuing",
+   "metric": "capex",
+   "low": 4200,
+   "high": 4300,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "4",
+   "note": "Excl. spectrum"
+  },
+  {
+   "issued": "2026-11-05",
+   "basis": "continuing",
+   "metric": "normalised_fcf",
+   "low": 2000,
+   "high": 2000,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "4",
+   "note": "c. \u00a32.0bn"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "FY26R",
+   "document": "Results for the full year to 31 March 2026 (fy26-release.pdf)",
+   "publisher": "BT Group plc",
+   "published": "2026-05-21",
+   "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy26/h2/fy26-release.pdf",
+   "checked_on": "2026-12-17",
+   "how_read": "Opened and read"
+  },
+  {
+   "source_id": "H1R",
+   "document": "Results for the half year to 30 September 2026 (h1-fy27-media-release.pdf)",
+   "publisher": "BT Group plc",
+   "published": "2026-11-05",
+   "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/quarterly-results/fy27/h1/h1-fy27-media-release.pdf",
+   "checked_on": "2026-12-17",
+   "how_read": "Opened and read"
+  },
+  {
+   "source_id": "OFCOM",
+   "document": "Connected Nations UK 2026 (summary page)",
+   "publisher": "Ofcom",
+   "published": "2026-12-01",
+   "url": "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/nine-in-10-homes-can-now-get-gigabit-broadband",
+   "checked_on": "2026-12-14",
+   "how_read": "Summary page read"
+  },
+  {
+   "source_id": "VMO2",
+   "document": "Virgin Media O2 Q3 2026 Earnings Release",
+   "publisher": "Virgin Media O2",
+   "published": "2026-11-03",
+   "url": "https://news.virginmediao2.co.uk/wp-content/uploads/2026/11/Virgin-Media-O2-Q3-2026-Earnings-Release.pdf",
+   "checked_on": "2026-12-14",
+   "how_read": "Opened and read"
+  },
+  {
+   "source_id": "REG21",
+   "document": "BT Openreach markets update (build cost per premise)",
+   "publisher": "The Register",
+   "published": "2021-11-04",
+   "url": "https://www.theregister.com/2021/11/04/bt_openreach_markets/",
+   "checked_on": "2026-12-17",
+   "how_read": "Opened and read"
+  }
+ ],
+ "facts": [
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Consumer",
+   "metric": "adj_revenue",
+   "value": 9695.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Business",
+   "metric": "adj_revenue",
+   "value": 5348.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "International",
+   "metric": "adj_revenue",
+   "value": 2499.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Openreach",
+   "metric": "adj_revenue",
+   "value": 6156.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Other",
+   "metric": "adj_revenue",
+   "value": 12.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Eliminations",
+   "metric": "adj_revenue",
+   "value": -3340.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": "Intra-group trading (Openreach sells to Consumer and Business)"
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "adj_revenue",
+   "value": 20370.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Consumer",
+   "metric": "adj_revenue",
+   "value": 9494.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Business",
+   "metric": "adj_revenue",
+   "value": 5257.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "International",
+   "metric": "adj_revenue",
+   "value": 2114.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Openreach",
+   "metric": "adj_revenue",
+   "value": 6190.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Other",
+   "metric": "adj_revenue",
+   "value": 13.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Eliminations",
+   "metric": "adj_revenue",
+   "value": -3422.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": "Intra-group trading"
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "adj_revenue",
+   "value": 19646.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Consumer",
+   "metric": "adj_ebitda",
+   "value": 2644.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Business",
+   "metric": "adj_ebitda",
+   "value": 1331.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "International",
+   "metric": "adj_ebitda",
+   "value": 205.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Openreach",
+   "metric": "adj_ebitda",
+   "value": 4029.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Other",
+   "metric": "adj_ebitda",
+   "value": 0.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": "Shown as a dash in the release"
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "adj_ebitda",
+   "value": 8209.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Consumer",
+   "metric": "adj_ebitda",
+   "value": 2602.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Business",
+   "metric": "adj_ebitda",
+   "value": 1266.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "International",
+   "metric": "adj_ebitda",
+   "value": 145.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Openreach",
+   "metric": "adj_ebitda",
+   "value": 4225.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Other",
+   "metric": "adj_ebitda",
+   "value": -8.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "adj_ebitda",
+   "value": 8230.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Consumer",
+   "metric": "capex",
+   "value": 1207.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "7",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Business",
+   "metric": "capex",
+   "value": 582.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "8",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "International",
+   "metric": "capex",
+   "value": 140.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "9",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Openreach",
+   "metric": "capex",
+   "value": 2838.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "10",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "capex",
+   "value": 4857.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "2",
+   "note": "Capex excluding spectrum (no spectrum in FY25)"
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Consumer",
+   "metric": "capex",
+   "value": 1155.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "7",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Business",
+   "metric": "capex",
+   "value": 616.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "8",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "International",
+   "metric": "capex",
+   "value": 109.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "9",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Openreach",
+   "metric": "capex",
+   "value": 3171.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "10",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "capex",
+   "value": 5114.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "2",
+   "note": "Capex excluding spectrum; reported capex incl. spectrum 5127"
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Consumer",
+   "metric": "normalised_fcf",
+   "value": 1025.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Business",
+   "metric": "normalised_fcf",
+   "value": 540.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "International",
+   "metric": "normalised_fcf",
+   "value": -34.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Openreach",
+   "metric": "normalised_fcf",
+   "value": 839.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Other",
+   "metric": "normalised_fcf",
+   "value": -772.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "normalised_fcf",
+   "value": 1598.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Consumer",
+   "metric": "normalised_fcf",
+   "value": 1273.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Business",
+   "metric": "normalised_fcf",
+   "value": 530.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "International",
+   "metric": "normalised_fcf",
+   "value": -117.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Openreach",
+   "metric": "normalised_fcf",
+   "value": 792.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Other",
+   "metric": "normalised_fcf",
+   "value": -970.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "normalised_fcf",
+   "value": 1508.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Consumer",
+   "metric": "adj_revenue",
+   "value": 4684.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Business",
+   "metric": "adj_revenue",
+   "value": 2589.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Openreach",
+   "metric": "adj_revenue",
+   "value": 3131.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Other",
+   "metric": "adj_revenue",
+   "value": 6.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Eliminations",
+   "metric": "adj_revenue",
+   "value": -1714.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "adj_revenue",
+   "value": 8696.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Consumer",
+   "metric": "adj_revenue",
+   "value": 4783.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Business",
+   "metric": "adj_revenue",
+   "value": 2574.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Openreach",
+   "metric": "adj_revenue",
+   "value": 3160.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Other",
+   "metric": "adj_revenue",
+   "value": 6.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Eliminations",
+   "metric": "adj_revenue",
+   "value": -1773.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "adj_revenue",
+   "value": 8750.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Consumer",
+   "metric": "adj_ebitda",
+   "value": 1274.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Business",
+   "metric": "adj_ebitda",
+   "value": 647.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Openreach",
+   "metric": "adj_ebitda",
+   "value": 2148.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Other",
+   "metric": "adj_ebitda",
+   "value": -9.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "adj_ebitda",
+   "value": 4060.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Consumer",
+   "metric": "adj_ebitda",
+   "value": 1255.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Business",
+   "metric": "adj_ebitda",
+   "value": 601.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Openreach",
+   "metric": "adj_ebitda",
+   "value": 2238.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Other",
+   "metric": "adj_ebitda",
+   "value": 3.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "adj_ebitda",
+   "value": 4097.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Consumer",
+   "metric": "capex",
+   "value": 567.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "7",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Business",
+   "metric": "capex",
+   "value": 268.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "8",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Openreach",
+   "metric": "capex",
+   "value": 1529.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "9",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "capex",
+   "value": 2390.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Consumer",
+   "metric": "capex",
+   "value": 509.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "7",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Business",
+   "metric": "capex",
+   "value": 318.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "8",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Openreach",
+   "metric": "capex",
+   "value": 1419.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "9",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "capex",
+   "value": 2282.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Consumer",
+   "metric": "normalised_fcf",
+   "value": 540.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Business",
+   "metric": "normalised_fcf",
+   "value": 164.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Openreach",
+   "metric": "normalised_fcf",
+   "value": 296.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Other",
+   "metric": "normalised_fcf",
+   "value": -431.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "normalised_fcf",
+   "value": 569.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "Re-presented"
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Consumer",
+   "metric": "normalised_fcf",
+   "value": 394.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Business",
+   "metric": "normalised_fcf",
+   "value": -25.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Openreach",
+   "metric": "normalised_fcf",
+   "value": 247.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Other",
+   "metric": "normalised_fcf",
+   "value": -380.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "normalised_fcf",
+   "value": 236.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY26",
+   "basis": "discontinued",
+   "unit": "International",
+   "metric": "adj_revenue",
+   "value": 1110.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "3",
+   "note": "Includes 150 from five businesses divested in FY26"
+  },
+  {
+   "period": "H1FY27",
+   "basis": "discontinued",
+   "unit": "International",
+   "metric": "adj_revenue",
+   "value": 923.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "H1FY26",
+   "basis": "discontinued",
+   "unit": "International",
+   "metric": "adj_ebitda",
+   "value": 66.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "3",
+   "note": "Includes 30 from divested businesses"
+  },
+  {
+   "period": "H1FY27",
+   "basis": "discontinued",
+   "unit": "International",
+   "metric": "adj_ebitda",
+   "value": 60.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "3",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "reported_revenue",
+   "value": 20358.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "reported_revenue",
+   "value": 19654.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "reported_pbt",
+   "value": 1334.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "reported_pbt",
+   "value": 1436.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "capex_incl_spectrum",
+   "value": 5127.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "net_debt",
+   "value": 19816.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "net_debt",
+   "value": 19966.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "cash_capex",
+   "value": 4937.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "16",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "cash_capex",
+   "value": 5169.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "16",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "interest_paid",
+   "value": 956.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "16",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "interest_paid",
+   "value": 1028.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "16",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "lease_payments",
+   "value": 739.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "16",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "lease_payments",
+   "value": 731.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "16",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "tax_paid",
+   "value": -35.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "16",
+   "note": "Net refund of 35 in FY25"
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "tax_paid",
+   "value": 58.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "16",
+   "note": ""
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "pension_deficit_payments",
+   "value": 803.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "16",
+   "note": "Below normalised FCF (glossary p.11)"
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "pension_deficit_payments",
+   "value": 790.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "16",
+   "note": "Below normalised FCF (glossary p.11)"
+  },
+  {
+   "period": "FY25",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "specific_items_cash",
+   "value": 498.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "6",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Group",
+   "metric": "specific_items_cash",
+   "value": 415.0,
+   "uom": "gbp_m",
+   "source_id": "FY26R",
+   "page": "6",
+   "note": ""
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "reported_revenue",
+   "value": 8700.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "reported_revenue",
+   "value": 8753.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "reported_pbt",
+   "value": 956.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "reported_pbt",
+   "value": 1071.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "net_debt",
+   "value": 21006.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "2",
+   "note": "At 30 September 2026"
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "cash_from_operations",
+   "value": 2868.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "14",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "cash_from_operations",
+   "value": 2567.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "14",
+   "note": ""
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "cash_capex",
+   "value": 2533.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "14",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "cash_capex",
+   "value": 2518.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "14",
+   "note": ""
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "interest_paid",
+   "value": 437.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "14",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "interest_paid",
+   "value": 385.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "14",
+   "note": ""
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "lease_payments",
+   "value": 335.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "14",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "lease_payments",
+   "value": 352.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "14",
+   "note": ""
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "tax_paid",
+   "value": 15.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "14",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "tax_paid",
+   "value": 13.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "14",
+   "note": ""
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "pension_deficit_payments",
+   "value": 789.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "14",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "pension_deficit_payments",
+   "value": 780.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "14",
+   "note": ""
+  },
+  {
+   "period": "H1FY26",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "specific_items_cash",
+   "value": 210.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "6",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Group",
+   "metric": "specific_items_cash",
+   "value": 157.0,
+   "uom": "gbp_m",
+   "source_id": "H1R",
+   "page": "6",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Openreach",
+   "metric": "fttp_premises_passed",
+   "value": 23.0,
+   "uom": "m",
+   "source_id": "FY26R",
+   "page": "1",
+   "note": "p.10 says over 22.9m"
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Openreach",
+   "metric": "fttp_premises_passed",
+   "value": 24.1,
+   "uom": "m",
+   "source_id": "H1R",
+   "page": "9",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Openreach",
+   "metric": "fttp_built_in_period",
+   "value": 4.8,
+   "uom": "m",
+   "source_id": "FY26R",
+   "page": "1",
+   "note": "Record"
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Openreach",
+   "metric": "fttp_built_in_period",
+   "value": 1.2,
+   "uom": "m",
+   "source_id": "H1R",
+   "page": "9",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Openreach",
+   "metric": "fttp_connections",
+   "value": 8.8,
+   "uom": "m",
+   "source_id": "FY26R",
+   "page": "10",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Openreach",
+   "metric": "fttp_connections",
+   "value": 9.9,
+   "uom": "m",
+   "source_id": "H1R",
+   "page": "9",
+   "note": "Passed 10m in October 2026"
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Openreach",
+   "metric": "fttp_net_adds",
+   "value": 2.2,
+   "uom": "m",
+   "source_id": "FY26R",
+   "page": "10",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Openreach",
+   "metric": "fttp_net_adds",
+   "value": 1.1,
+   "uom": "m",
+   "source_id": "H1R",
+   "page": "9",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Openreach",
+   "metric": "fttp_takeup_reported",
+   "value": 38.0,
+   "uom": "pct",
+   "source_id": "FY26R",
+   "page": "10",
+   "note": "Reported as over 38%"
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Openreach",
+   "metric": "fttp_takeup_reported",
+   "value": 41.0,
+   "uom": "pct",
+   "source_id": "H1R",
+   "page": "9",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Openreach",
+   "metric": "broadband_line_losses",
+   "value": 825.0,
+   "uom": "k",
+   "source_id": "FY26R",
+   "page": "10",
+   "note": ""
+  },
+  {
+   "period": "H1FY27",
+   "basis": "continuing",
+   "unit": "Openreach",
+   "metric": "broadband_line_losses",
+   "value": 366.0,
+   "uom": "k",
+   "source_id": "H1R",
+   "page": "9",
+   "note": ""
+  },
+  {
+   "period": "FY26",
+   "basis": "old",
+   "unit": "Consumer",
+   "metric": "broadband_arpu",
+   "value": 41.7,
+   "uom": "gbp_month",
+   "source_id": "FY26R",
+   "page": "1",
+   "note": "Down 1%"
+  }
+ ],
+ "assumptions": {
+  "budget": {
+   "basis": "guidance_midpoint_nov_2026",
+   "phasing_method": "h1_share_prior_year"
+  },
+  "fttp": {
+   "scenarios": {
+    "base": {
+     "build_cost": 450,
+     "connect_cost": 400,
+     "wholesale_arpu": 18.0,
+     "incremental_share": 0.5,
+     "opex_saving": 25,
+     "terminal_takeup": 0.6,
+     "discount_rate": 0.08
+    },
+    "bull": {
+     "build_cost": 380,
+     "connect_cost": 320,
+     "wholesale_arpu": 20.0,
+     "incremental_share": 0.6,
+     "opex_saving": 35,
+     "terminal_takeup": 0.7,
+     "discount_rate": 0.07
+    },
+    "bear": {
+     "build_cost": 550,
+     "connect_cost": 480,
+     "wholesale_arpu": 16.0,
+     "incremental_share": 0.4,
+     "opex_saving": 15,
+     "terminal_takeup": 0.5,
+     "discount_rate": 0.09
+    }
+   },
+   "build_cost_note": "GBP per premise passed. BT said 250-300 in Nov 2021 (The Register). Base 450 reflects inflation and a more rural mix late in the build; it is calibrated so the H1 FY27 Openreach capex split leaves a plausible non-build residual.",
+   "connect_cost_note": "GBP per new FTTP connection. Not disclosed by BT; assumption.",
+   "wholesale_arpu_note": "GBP per FTTP line per month, wholesale. Not disclosed per line; assumption to be checked against Openreach's published price list.",
+   "incremental_share_note": "Share of FTTP rental that is new revenue rather than copper revenue it replaces.",
+   "opex_saving_note": "GBP per migrated line per year from lower faults and copper retirement; assumption.",
+   "ebitda_margin_source": "Openreach FY26 adjusted EBITDA / revenue = 4,225 / 6,190 = 68.3% (derived)",
+   "starting_takeup": 0.41,
+   "ramp_years": 6,
+   "horizon_years": 25,
+   "asset_life_years": [
+    20,
+    25,
+    30
+   ]
+  },
+  "forecast": {
+   "scenarios": {
+    "base": {
+     "consumer_growth": 0.01,
+     "business_growth": -0.01,
+     "openreach_growth": 0.02,
+     "openreach_margin_step": 0.005,
+     "build_cost_inflation": 0.03,
+     "wc_other": [
+      -300,
+      -150,
+      -100
+     ]
+    },
+    "bull": {
+     "consumer_growth": 0.02,
+     "business_growth": 0.0,
+     "openreach_growth": 0.03,
+     "openreach_margin_step": 0.008,
+     "build_cost_inflation": 0.02,
+     "wc_other": [
+      -200,
+      -50,
+      0
+     ]
+    },
+    "bear": {
+     "consumer_growth": 0.0,
+     "business_growth": -0.025,
+     "openreach_growth": 0.01,
+     "openreach_margin_step": 0.002,
+     "build_cost_inflation": 0.05,
+     "wc_other": [
+      -400,
+      -250,
+      -200
+     ]
+    }
+   },
+   "premises_passed_end": {
+    "FY27": 25.0,
+    "FY28": 27.0,
+    "FY29": 28.5
+   },
+   "connection_net_adds": {
+    "FY27": 2.1,
+    "FY28": 2.0,
+    "FY29": 1.8
+   },
+   "h2_connection_net_adds_fy27": 1.0,
+   "non_openreach_capex_change": -0.03,
+   "annualise_h1_cash_items": true
+  },
+  "controls": {
+   "tolerance_gbp_m": 1,
+   "takeup_tolerance_pct": 1.0,
+   "rebase_tolerance_gbp_m": 150
+  }
+ }
+}

@@ -1,0 +1,46 @@
+# Every number here is an ASSUMPTION or a DERIVED input, never a reported BT figure.
+# Reported figures live in data/raw/*.csv with a source and page.
+
+budget:
+  # BT publishes no internal budget. The FY27 "budget" is the midpoint of the
+  # 5 Nov 2026 guidance (continuing basis, excludes TalkTalk).
+  basis: guidance_midpoint_nov_2026
+  # H1 phasing = share of the full year that H1 represented last year (derived).
+  # FY26 continuing full year is approximated as FY26 old basis minus International,
+  # because the re-presented FY26 full-year workbook was not used.
+  phasing_method: h1_share_prior_year
+
+fttp:
+  scenarios:
+    base: {build_cost: 450, connect_cost: 400, wholesale_arpu: 18.0, incremental_share: 0.50, opex_saving: 25, terminal_takeup: 0.60, discount_rate: 0.08}
+    bull: {build_cost: 380, connect_cost: 320, wholesale_arpu: 20.0, incremental_share: 0.60, opex_saving: 35, terminal_takeup: 0.70, discount_rate: 0.07}
+    bear: {build_cost: 550, connect_cost: 480, wholesale_arpu: 16.0, incremental_share: 0.40, opex_saving: 15, terminal_takeup: 0.50, discount_rate: 0.09}
+  # Notes on each driver
+  build_cost_note: "GBP per premise passed. BT said 250-300 in Nov 2021 (The Register). Base 450 reflects inflation and a more rural mix late in the build; it is calibrated so the H1 FY27 Openreach capex split leaves a plausible non-build residual."
+  connect_cost_note: "GBP per new FTTP connection. Not disclosed by BT; assumption."
+  wholesale_arpu_note: "GBP per FTTP line per month, wholesale. Not disclosed per line; assumption to be checked against Openreach's published price list."
+  incremental_share_note: "Share of FTTP rental that is new revenue rather than copper revenue it replaces."
+  opex_saving_note: "GBP per migrated line per year from lower faults and copper retirement; assumption."
+  ebitda_margin_source: "Openreach FY26 adjusted EBITDA / revenue = 4,225 / 6,190 = 68.3% (derived)"
+  starting_takeup: 0.41          # H1 FY27 reported take-up
+  ramp_years: 6                  # years to reach terminal take-up
+  horizon_years: 25
+  asset_life_years: [20, 25, 30] # depreciation sensitivity
+
+forecast:
+  scenarios:
+    base: {consumer_growth: 0.010, business_growth: -0.010, openreach_growth: 0.020, openreach_margin_step: 0.005, build_cost_inflation: 0.03, wc_other: [-300, -150, -100]}
+    bull: {consumer_growth: 0.020, business_growth: 0.000, openreach_growth: 0.030, openreach_margin_step: 0.008, build_cost_inflation: 0.02, wc_other: [-200, -50, 0]}
+    bear: {consumer_growth: 0.000, business_growth: -0.025, openreach_growth: 0.010, openreach_margin_step: 0.002, build_cost_inflation: 0.05, wc_other: [-400, -250, -200]}
+  # Openreach build plan (assumption; BT's target is 25m premises, now expected by March 2027)
+  premises_passed_end: {FY27: 25.0, FY28: 27.0, FY29: 28.5}
+  connection_net_adds: {FY27: 2.1, FY28: 2.0, FY29: 1.8}
+  h2_connection_net_adds_fy27: 1.0
+  non_openreach_capex_change: -0.03   # per year, FY28 onward
+  # FY27 cash items annualised from H1 FY27 (derived): interest, leases, tax
+  annualise_h1_cash_items: true
+
+controls:
+  tolerance_gbp_m: 1      # rounding tolerance for tie-outs
+  takeup_tolerance_pct: 1.0
+  rebase_tolerance_gbp_m: 150

@@ -1,0 +1,11 @@
+issued,basis,metric,low,high,uom,source_id,page,note
+2026-05-21,old,adj_revenue,19000,19500,gbp_m,FY26R,4,FY27 outlook incl. International
+2026-05-21,old,adj_service_revenue,15100,15400,gbp_m,FY26R,4,UK service revenue
+2026-05-21,old,adj_ebitda,8200,8300,gbp_m,FY26R,4,
+2026-05-21,old,capex,4300,4300,gbp_m,FY26R,4,c. £4.3bn excl. spectrum
+2026-05-21,old,normalised_fcf,2000,2000,gbp_m,FY26R,4,c. £2.0bn
+2026-11-05,continuing,adj_revenue,17100,17600,gbp_m,H1R,4,Continuing; excludes TalkTalk
+2026-11-05,continuing,adj_service_revenue,15100,15400,gbp_m,H1R,4,
+2026-11-05,continuing,adj_ebitda,8100,8200,gbp_m,H1R,4,
+2026-11-05,continuing,capex,4200,4300,gbp_m,H1R,4,Excl. spectrum
+2026-11-05,continuing,normalised_fcf,2000,2000,gbp_m,H1R,4,c. £2.0bn

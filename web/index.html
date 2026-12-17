@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BT Group · Capex & Investment Reporting Pack</title>
+<meta name="description" content="H1 FY27 results pack for BT Group: unit variances, cash bridge, budget vs actual, re-presentation, full-fibre economics, forecast and controls.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="mark" aria-hidden="true">P&amp;I</div>
+    <div>
+      <h1>BT Group · Capex &amp; Investment Reporting Pack</h1>
+      <p class="sub">H1 FY27 (six months to 30 Sep 2026) · continuing operations · £m unless stated</p>
+    </div>
+  </div>
+  <div class="meta" id="meta"></div>
+</header>
+<nav class="tabs" role="tablist" id="tabs">
+  <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+  <button role="tab" data-tab="variance">Variance</button>
+  <button role="tab" data-tab="cash">Cash &amp; budget</button>
+  <button role="tab" data-tab="rebase">Re-presentation</button>
+  <button role="tab" data-tab="fttp">Full fibre</button>
+  <button role="tab" data-tab="forecast">Forecast</button>
+  <button role="tab" data-tab="controls">Controls</button>
+  <button role="tab" data-tab="sources">Sources</button>
+</nav>
+<main id="app">
+  <section data-panel="overview" class="panel active">
+    <div class="kpis" id="kpis"></div>
+    <div class="grid2">
+      <div class="card"><h2>Management commentary</h2><ul class="commentary" id="commentary"></ul></div>
+      <div class="card"><h2>Capex intensity (capex ÷ revenue)</h2><div id="intensity"></div>
+        <p class="note">Virgin Media O2 from its Q3 2026 release (nine months). BT figures derived from BT's releases.</p></div>
+    </div>
+    <div class="card"><h2>Results by unit, H1 FY27 vs H1 FY26</h2><div id="overviewTable"></div></div>
+  </section>
+
+  <section data-panel="variance" class="panel">
+    <div class="filters">
+      <label>Metric <select id="varMetric"></select></label>
+      <label>Period <select id="varPeriod"><option value="h1">H1 FY27 vs H1 FY26 (continuing)</option><option value="fy">FY26 vs FY25 (old basis, with International)</option></select></label>
+    </div>
+    <div class="card"><h2 id="varTitle"></h2><div id="varChart" class="chart"></div></div>
+    <div class="card"><h2>Variance table</h2><div id="varTable"></div></div>
+  </section>
+
+  <section data-panel="cash" class="panel">
+    <div class="grid2">
+      <div class="card"><h2>Normalised FCF bridge, H1 FY26 → H1 FY27</h2><div id="fcfChart" class="chart"></div>
+        <p class="note">Rebuilt from the cash flow statement (H1 release p.14). Pension deficit payments and specific items are added back because BT defines normalised FCF before them (FY26 release glossary, p.11).</p></div>
+      <div class="card"><h2>FY26: adjusted EBITDA to cash</h2><div id="fy26Chart" class="chart"></div></div>
+    </div>
+    <div class="card"><h2>H1 actual vs phased FY27 'budget'</h2><div id="bvaTable"></div>
+      <p class="note">BT publishes no budget. Budget = midpoint of the 5 Nov 2026 FY27 guidance × the share of last year that H1 represented (FY26 continuing approximated as FY26 minus International).</p></div>
+  </section>
+
+  <section data-panel="rebase" class="panel">
+    <div class="grid2">
+      <div class="card"><h2>FY27 revenue guidance: May vs November</h2><div id="rebaseChart" class="chart"></div></div>
+      <div class="card"><h2>Why the £1.9bn is not a miss</h2>
+        <p>In June 2026 BT agreed to form a 50:50 joint venture with Verizon for International. From H1 FY27, International is a discontinued operation and every comparative is re-presented. The May guidance included it; the November guidance does not.</p>
+        <p>Compare the two without a mapping table and revenue guidance appears to drop by £1.9bn. Map International out and the change almost disappears.</p>
+        <div id="rebaseTable"></div></div>
+    </div>
+    <div class="card"><h2>Mapping table: old basis → continuing basis</h2><div id="mapTable"></div></div>
+  </section>
+
+  <section data-panel="fttp" class="panel">
+    <div class="kpis small" id="fttpKpis"></div>
+    <div class="grid2">
+      <div class="card"><h2>Return per premise passed</h2>
+        <div class="scen" id="fttpScen"></div>
+        <div id="sliders" class="sliders"></div>
+        <p class="note">Every driver here is an assumption, not a BT disclosure. Build cost: BT said £250–300 per premise in Nov 2021; the base uses £450 for inflation and a more rural mix. Margin = Openreach FY26 EBITDA ÷ revenue (68.3%, derived).</p>
+      </div>
+      <div class="card"><div class="results" id="fttpResults"></div><div id="fttpChart" class="chart"></div>
+        <p class="note">Standalone incremental return. It leaves out defensive value: keeping lines that would otherwise move to rival fibre networks.</p></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h2>Sensitivity: NPV per premise (£), base case</h2><div id="heat"></div></div>
+      <div class="card"><h2>Openreach capex split (base unit costs)</h2><div id="splitTable"></div>
+        <p class="note">Residual = capex not explained by premises built × build cost and connections × connection cost (derived). It rose sharply in H1 FY27, so the build cost per premise is probably rising on the rural tail.</p></div>
+    </div>
+  </section>
+
+  <section data-panel="forecast" class="panel">
+    <div class="filters"><div class="scen" id="fcScen"></div></div>
+    <div class="grid2">
+      <div class="card"><h2>Normalised FCF path</h2><div id="fcChart" class="chart"></div></div>
+      <div class="card"><h2>Check against BT's outlook</h2><div id="fcChecks"></div></div>
+    </div>
+    <div class="card"><h2>Forecast (£m), continuing operations, excludes TalkTalk</h2><div id="fcTable"></div>
+      <p class="note">FY27E = H1 actual + H2 at the H1 run-rate; Openreach capex = premises built × build cost + connections × connection cost + the H1 non-build residual. Cash items annualised from H1 FY27.</p></div>
+  </section>
+
+  <section data-panel="controls" class="panel">
+    <div class="kpis small" id="ctlKpis"></div>
+    <div class="card"><h2>Control register</h2><div id="ctlTable"></div></div>
+  </section>
+
+  <section data-panel="sources" class="panel">
+    <div class="card"><h2>Documents</h2><div id="srcTable"></div></div>
+    <div class="card"><h2>Fact table (every reported figure, with page)</h2>
+      <div class="filters"><label>Search <input id="factSearch" type="search" placeholder="e.g. Openreach capex"></label></div>
+      <div id="factTable" class="scroll"></div></div>
+  </section>
+</main>
+<div id="tip" class="tip" role="status" aria-live="polite"></div>
+<footer>Built by Subhadip Pal from BT Group's published results. Not affiliated with or endorsed by BT. Derived figures and assumptions are labelled. <a href="https://github.com/Alpha-analyst/bt-capex-investment-reporting">Source code</a></footer>
+<script src="fttp.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
