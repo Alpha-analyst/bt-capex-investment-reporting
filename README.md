@@ -1,5 +1,7 @@
 # BT Group · Capex & Investment Reporting Pack
 
+> This project is **Episode 9: The £1.9bn phantom** of [Alpha Analyst](https://alpha-analyst.github.io/#ep-bt-capex-investment-reporting), my portfolio told as a manga.
+
 A half-year results pack for BT Group, built the way a Performance & Investment (P&I) reporting team would build it: every figure traced to a page of BT's own releases, a controls tab that reconciles units to group, a budget-vs-actual with commentary, a full-fibre (FTTP) investment case, and a three-year driver forecast checked against BT's guidance.
 
 **Live app:** [alpha-analyst.github.io/bt-capex-investment-reporting](https://alpha-analyst.github.io/bt-capex-investment-reporting/) · **Excel model:** [`model/BT_PI_Model.xlsx`](model/BT_PI_Model.xlsx) · **Results pack:** [`outputs/Results_Pack.pdf`](outputs/Results_Pack.pdf)
