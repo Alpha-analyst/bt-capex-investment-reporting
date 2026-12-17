@@ -2,7 +2,7 @@
 
 A half-year results pack for BT Group, built the way a Performance & Investment (P&I) reporting team would build it: every figure traced to a page of BT's own releases, a controls tab that reconciles units to group, a budget-vs-actual with commentary, a full-fibre (FTTP) investment case, and a three-year driver forecast checked against BT's guidance.
 
-**Live app:** _added after the first GitHub Pages deploy_ · **Excel model:** [`model/BT_PI_Model.xlsx`](model/BT_PI_Model.xlsx) · **Results pack:** [`outputs/Results_Pack.pdf`](outputs/Results_Pack.pdf)
+**Live app:** [alpha-analyst.github.io/bt-capex-investment-reporting](https://alpha-analyst.github.io/bt-capex-investment-reporting/) · **Excel model:** [`model/BT_PI_Model.xlsx`](model/BT_PI_Model.xlsx) · **Results pack:** [`outputs/Results_Pack.pdf`](outputs/Results_Pack.pdf)
 
 ![Overview](docs/screenshots/overview.png)
 
